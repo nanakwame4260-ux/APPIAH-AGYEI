@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "surface-tint": "#525e7a", "on-secondary-container": "#572000", "text-muted": "#667085", "secondary-container": "#fe6b00", "surface-container-low": "#f0f3ff", "on-secondary": "#ffffff", "error-container": "#ffdad6", "inverse-surface": "#283140", "outline-variant": "#c5c6ce", "primary-fixed-dim": "#bac6e6", "on-background": "#131c2a", "on-surface-variant": "#45474d", "inverse-on-surface": "#ecf1ff", "on-tertiary-container": "#32975b", "on-tertiary": "#ffffff", "whatsapp-green": "#25D366", "surface-dim": "#d1daee", "surface-container-lowest": "#ffffff", "on-primary-container": "#7985a2", "tertiary-container": "#00230f", "on-tertiary-fixed": "#00210e", "border-divider": "#E8ECF1", "on-secondary-fixed": "#351000", "tertiary": "#000401", "tertiary-fixed": "#94f7b2", "status-error": "#C93636", "secondary": "#a04100", "background": "#f9f9ff", "outline": "#75777e", "error": "#ba1a1a", "on-secondary-fixed-variant": "#7a3000", "deep-navy": "#0A1426", "tertiary-fixed-dim": "#78db98", "primary": "#00030f", "surface-container": "#e7eeff", "surface": "#f9f9ff", "inverse-primary": "#bac6e6", "on-tertiary-fixed-variant": "#00522b", "secondary-fixed-dim": "#ffb693", "surface-container-high": "#dfe8fd", "on-primary-fixed-variant": "#3a4761", "on-primary-fixed": "#0e1b33", "on-primary": "#ffffff", "orange-hover": "#E85F00", "primary-container": "#101d35", "secondary-fixed": "#ffdbcc", "status-warning": "#B76E00", "on-error": "#ffffff", "primary-fixed": "#d8e2ff", "surface-variant": "#dae3f7", "surface-container-highest": "#dae3f7", "background-subtle": "#F7F8FA", "surface-bright": "#f9f9ff", "on-surface": "#131c2a", "on-error-container": "#93000a" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "gutter": "1rem", "space-3xl": "4rem", "space-xs": "0.5rem", "margin-desktop": "2rem", "space-md": "1rem", "space-lg": "1.5rem", "space-2xl": "3rem", "margin": "1rem", "space-xl": "2rem", "space-2xs": "0.25rem", "gutter-desktop": "1.5rem", "space-sm": "0.75rem" }, "fontFamily": { "display-hero": ["Inter"], "body-regular": ["Inter"], "body-compact": ["Inter"], "label-badge": ["Inter"], "display-hero-mobile": ["Inter"], "headline-lg-mobile": ["Inter"], "label-caption": ["Inter"], "headline-lg": ["Inter"], "headline-md": ["Inter"], "label-btn": ["Inter"], "spec-code": ["Inter"], "product-title": ["Inter"], "price-md": ["Inter"], "headline-sm": ["Inter"], "price-lg": ["Inter"] }, "fontSize": { "display-hero": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "body-regular": ["15px", { "lineHeight": "24px", "fontWeight": "400" }], "body-compact": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "label-badge": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }], "display-hero-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "800" }], "headline-lg-mobile": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "label-caption": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "headline-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }], "label-btn": ["15px", { "lineHeight": "20px", "fontWeight": "600" }], "spec-code": ["13px", { "lineHeight": "18px", "letterSpacing": "0.03em", "fontWeight": "500" }], "product-title": ["16px", { "lineHeight": "22px", "fontWeight": "600" }], "price-md": ["18px", { "lineHeight": "24px", "fontWeight": "700" }], "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }], "price-lg": ["24px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "700" }] } } } };</script><style>@layer base{html,body{width:100%;margin:0;padding:0;background-color:#f9f9ff;}body{overscroll-behavior-y:none;font-family:'Inter',sans-serif;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-regular text-on-surface antialiased flex flex-col min-h-screen"><header class="fixed top-0 inset-x-0 z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(10,20,38,0.06)] pt-safe"><div class="h-16 px-gutter flex items-center justify-between gap-space-xs"><div class="flex items-center gap-space-xs"><button aria-label="Go Back" class="w-11 h-11 flex items-center justify-center rounded-lg text-primary-container active:bg-surface-container-high transition-colors" onclick="history.back()" type="button"><span class="material-symbols-outlined text-[24px]">arrow_back</span></button><div class="flex items-center gap-space-2xs"><img alt="AutoVault Automotive Parts Logo.png" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrC6hHPol3muMPufgA6KJ1gBWeqcQ0Qbbki6yPT8veIY6oeC2L80nhg7OLzEYVGa-XPEYT7st0k-WfFXRSDy2CeqnwCQ-xrNVAfaBWEwZam0cBTcVeFD6iBdAPwWqy0mgjcp8TMmDufr2RfQ8eCwYdgv1vARz-jgPEII-u4l2v9pqBs7a_wc0YeD0DL9Z5aCtaDEc0H0F5TvVUIE_QfBfkQJXR2kNVky8ncuMgE0RprGogC1UEqbVw6_MGEy"/><h1 class="font-product-title text-product-title text-primary-container tracking-tight truncate max-w-[170px]">Cart And Checkout</h1></div></div><div class="flex items-center gap-space-2xs"><a aria-label="Quick WhatsApp Support" class="w-11 h-11 flex items-center justify-center rounded-lg text-whatsapp-green hover:bg-surface-container-low transition-colors" href="https://wa.me/233554592486" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[24px]">chat</span></a><a aria-label="View Cart" class="relative w-11 h-11 flex items-center justify-center rounded-lg text-primary-container hover:bg-surface-container-low transition-colors" data-path="cart-and-checkout" href="#"><span class="material-symbols-outlined text-[24px]">shopping_cart</span><span class="absolute top-1.5 right-1.5 min-w-[18px] h-[18px] px-1 rounded-full bg-secondary-container text-on-secondary font-label-badge text-[10px] leading-none flex items-center justify-center font-bold">3</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center ml-space-2xs shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 bg-surface pb-safe"><div class="flex flex-col w-full pb-28">
+<!-- Breadcrumb & Cart Return -->
+<div class="px-gutter pt-space-xs pb-space-2xs flex items-center justify-between">
+<div class="flex items-center gap-space-2xs text-text-muted font-body-compact text-body-compact">
+<a class="hover:text-primary-container transition-colors" href="#">Home</a>
+<span class="text-outline-variant">›</span>
+<a class="hover:text-primary-container transition-colors" href="#">Cart</a>
+<span class="text-outline-variant">›</span>
+<span class="text-primary-container font-semibold">Checkout</span>
+</div>
+<a class="flex items-center gap-1 font-label-badge text-label-badge text-secondary-container hover:text-orange-hover" href="#">
+<span class="material-symbols-outlined text-[16px]">chevron_left</span>
+      Back to Cart
+    </a>
+</div>
+<!-- 3-Stage Progress Indicator -->
+<div class="px-gutter py-space-sm">
+<div class="bg-surface-container-lowest p-space-sm rounded-xl shadow-sm">
+<div class="grid grid-cols-3 gap-space-2xs relative">
+<!-- Connecting Line Background -->
+<div class="absolute top-4 left-6 right-6 h-0.5 bg-surface-container-high -z-0"></div>
+<!-- Step 1: Cart Completed -->
+<div class="flex flex-col items-center text-center relative z-10">
+<div class="w-8 h-8 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-bold text-[12px] shadow-sm">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</div>
+<span class="font-label-badge text-label-badge text-primary-container mt-1 font-semibold">Cart</span>
+<span class="font-label-caption text-label-caption text-whatsapp-green">Done</span>
+</div>
+<!-- Step 2: Details (Active) -->
+<div class="flex flex-col items-center text-center relative z-10">
+<div class="w-8 h-8 rounded-full bg-secondary-container text-on-secondary flex items-center justify-center font-bold text-[12px] shadow-sm">
+            02
+          </div>
+<span class="font-label-badge text-label-badge text-secondary-container mt-1 font-bold">Review</span>
+<span class="font-label-caption text-label-caption text-text-muted">In Progress</span>
+</div>
+<!-- Step 3: WhatsApp Dispatch (Upcoming) -->
+<div class="flex flex-col items-center text-center relative z-10">
+<div class="w-8 h-8 rounded-full bg-surface-container-high text-text-muted flex items-center justify-center font-bold text-[12px]">
+            03
+          </div>
+<span class="font-label-badge text-label-badge text-text-muted mt-1">WhatsApp</span>
+<span class="font-label-caption text-label-caption text-outline">Upcoming</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Mobile Hero Header -->
+<div class="px-gutter py-space-xs flex flex-col gap-1">
+<div class="inline-flex items-center gap-1.5 self-start px-2.5 py-1 rounded-full bg-primary-container text-on-primary text-[11px] font-semibold tracking-wide">
+<span class="w-2 h-2 rounded-full bg-whatsapp-green"></span>
+      AutoVault Direct Order
+    </div>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-primary-container mt-1">Review Your Order</h2>
+<p class="font-body-compact text-body-compact text-text-muted">
+      Review your genuine vehicle parts and enter local delivery details to proceed to instant WhatsApp order locking.
+    </p>
+</div>
+<div class="px-gutter flex flex-col gap-space-md mt-space-sm">
+<!-- Collapsible Order Summary Card -->
+<section class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden" id="summarySection">
+<div class="w-full p-space-md flex items-center justify-between cursor-pointer active:bg-surface-container-low transition-colors" onclick="toggleSummaryAccordion()" role="button" tabindex="0">
+<div class="flex items-center gap-2">
+<div class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[20px]">shopping_bag</span>
+</div>
+<div class="text-left">
+<div class="flex items-center gap-1.5">
+<span class="font-product-title text-product-title text-primary-container">Order Summary</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-primary-container font-label-badge text-label-badge">3 items</span>
+</div>
+<span class="font-label-caption text-label-caption text-text-muted">Tap to show/hide part breakdown</span>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<span class="font-price-md text-price-md text-primary-container">GH₵1,400.00</span>
+<span class="material-symbols-outlined text-[20px] text-text-muted transition-transform duration-300" id="summaryArrow">expand_less</span>
+</div>
+</div>
+<!-- Itemized breakdown (default expanded) -->
+<div class="px-space-md pb-space-md flex flex-col gap-space-sm" id="summaryContent">
+<div class="h-px bg-surface-container-high w-full"></div>
+<!-- Part 1: Ceramic Pro Performance Brake Pads -->
+<div class="flex gap-space-sm items-center py-1">
+<div class="w-16 h-16 rounded-lg bg-background-subtle p-1 shrink-0 flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover rounded" data-alt="Studio product photograph of Ceramic Pro cross-drilled slotted performance brake rotor and disc brake pad set, resting on pristine brushed industrial metal surface under crisp studio lighting with subtle reflections and clean automotive engineering precision" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxR1kbg6tQbSsI9FsZGjRm0Kbtn2e-mov_9MxWMgHxccllwiR3X_pMp5DdzP0pclPXSJtQuKc35kJ3D58WlePtVKxWQk0JP4RNiLh2sjx9AoQ9oY2slVKhEZWr7j3_aW-PqaxyjcfIL2wvpf_3MpJR7kpyuHR6DSi5fx_HtxouBVORfOyGkV2iDRWiflCO2-ehUILccz8PfFoEgyBJtBGw1X9AOXSTn8Rsu96B65SS"/>
+</div>
+<div class="flex-1 min-w-0">
+<span class="font-spec-code text-[11px] text-text-muted uppercase">Bosch • OEM Grade</span>
+<h4 class="font-product-title text-[14px] text-primary-container truncate">Toyota Corolla Brake Pads Set</h4>
+<div class="flex items-center justify-between mt-1">
+<span class="font-body-compact text-[13px] text-text-muted">Qty: 2 × GH₵350</span>
+<span class="font-product-title text-[14px] text-primary-container font-semibold">GH₵700.00</span>
+</div>
+</div>
+</div>
+<!-- Part 2: MaxFlow XP Synthetic Oil & Air Filter -->
+<div class="flex gap-space-sm items-center py-1">
+<div class="w-16 h-16 rounded-lg bg-background-subtle p-1 shrink-0 flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover rounded" data-alt="High contrast commercial product photography of black canister MaxFlow XP synthetic automotive oil filter alongside a square red pleated engine air filter with black rubber gasket on solid matte grey surface under crisp daylight lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVF64QZSmwm5GXcImV1g5F_RTMg0At-89lRo5JcGvoSaZ-bHFXrVVwOEPBI1qBuTeOeIMKYgHY9YsrohSOm4w4Vyavw7yzhiTwVa6qJLQx82VUGsSPLnZ_ILMDqY2K4yvIX3YKH6uhM1A0-bC4iHG2Pj1Jk1C0Qhq4Alz1QCRb4BE7-u99PExd_Wvs3skCa-q0jw-9cSwMfQEKREptm6uW2CozC2Dr15Pe2aRJSrJ4"/>
+</div>
+<div class="flex-1 min-w-0">
+<span class="font-spec-code text-[11px] text-text-muted uppercase">Denso • Synthetic Pro</span>
+<h4 class="font-product-title text-[14px] text-primary-container truncate">Toyota Engine Oil &amp; Air Filter</h4>
+<div class="flex items-center justify-between mt-1">
+<span class="font-body-compact text-[13px] text-text-muted">Qty: 1 × GH₵80</span>
+<span class="font-product-title text-[14px] text-primary-container font-semibold">GH₵80.00</span>
+</div>
+</div>
+</div>
+<!-- Part 3: Yellow Performance Coilovers / Shock Absorber -->
+<div class="flex gap-space-sm items-center py-1">
+<div class="w-16 h-16 rounded-lg bg-background-subtle p-1 shrink-0 flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover rounded" data-alt="Vertical high resolution product photo of a high-performance yellow spring coilover shock absorber strut assembly with adjustable anodized mounting bracket and fluid reservoir against soft light grey background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhyjN_Onekd2dln2-JWGMGPK6UiP3W9-d0HCFHB1WWk7sgNx9j2hgov3zC70_QT9-9TOGu1gCtP_JbXvrlhNhIrbvRZJ7e7JERWHfeWwvIUFBMOQXlAO1YxTT6rI-0I2ufcCjKnRVtUU1gC1sdQzzKDUaVf35vvvggcqwXoGsUJ2iLEH6xo4b8_Luxalyqs8751GBcgHrbCGjrq3jkwjx5QY7K7ybYSoGDjWR0ew0E"/>
+</div>
+<div class="flex-1 min-w-0">
+<span class="font-spec-code text-[11px] text-text-muted uppercase">KYB • Heavy Duty Gas</span>
+<h4 class="font-product-title text-[14px] text-primary-container truncate">Front Heavy Shock Absorber Strut</h4>
+<div class="flex items-center justify-between mt-1">
+<span class="font-body-compact text-[13px] text-text-muted">Qty: 1 × GH₵620</span>
+<span class="font-product-title text-[14px] text-primary-container font-semibold">GH₵620.00</span>
+</div>
+</div>
+</div>
+<div class="h-px bg-surface-container-high w-full my-1"></div>
+<!-- Cost Breakdown Row -->
+<div class="flex flex-col gap-1.5 font-body-compact text-body-compact">
+<div class="flex justify-between text-text-muted">
+<span>Parts Subtotal</span>
+<span class="font-medium text-primary-container">GH₵1,400.00</span>
+</div>
+<div class="flex justify-between items-center text-text-muted">
+<div class="flex items-center gap-1">
+<span>Ghana Delivery Fee</span>
+<span class="material-symbols-outlined text-[14px] text-text-muted">info</span>
+</div>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-status-warning font-label-badge text-[11px] font-bold">To Be Confirmed</span>
+</div>
+<div class="flex justify-between text-primary-container font-semibold pt-1">
+<span class="text-[15px]">Estimated Total</span>
+<span class="font-price-md text-price-md text-secondary-container">GH₵1,400.00</span>
+</div>
+</div>
+<div class="p-2.5 rounded-lg bg-surface-container-low flex items-start gap-2 mt-1">
+<span class="material-symbols-outlined text-[18px] text-whatsapp-green shrink-0 mt-0.5">verified_user</span>
+<p class="font-label-caption text-label-caption text-on-surface-variant">
+            Zero online card deduction. Availability, exact dispatch location, and MoMo / Cash-on-Delivery payment will be agreed via WhatsApp.
+          </p>
+</div>
+</div>
+</section>
+<!-- Card 1: Contact Details -->
+<section class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center gap-2">
+<div class="w-7 h-7 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-bold text-[13px]">
+          1
+        </div>
+<h3 class="font-headline-sm text-headline-sm text-primary-container">Your Contact Details</h3>
+</div>
+<div class="flex flex-col gap-space-xs mt-1">
+<label class="font-label-btn text-[13px] text-primary-container" for="custName">Full Name <span class="text-error">*</span></label>
+<div class="flex items-center bg-background-subtle rounded-lg px-3 py-2.5 gap-2 focus-within:bg-surface-container-lowest focus-within:shadow-sm transition-all">
+<span class="material-symbols-outlined text-[20px] text-text-muted">person</span>
+<input class="w-full bg-transparent font-body-regular text-body-regular text-on-surface outline-none placeholder:text-text-muted" id="custName" placeholder="e.g. Kwame Mensah" type="text" value="Kwame Mensah"/>
+</div>
+</div>
+<div class="flex flex-col gap-space-xs">
+<div class="flex justify-between items-center">
+<label class="font-label-btn text-[13px] text-primary-container" for="custPhone">Phone / WhatsApp Number <span class="text-error">*</span></label>
+<span class="font-label-caption text-label-caption text-whatsapp-green font-medium">WhatsApp Priority</span>
+</div>
+<div class="flex items-center bg-background-subtle rounded-lg px-3 py-2.5 gap-2 focus-within:bg-surface-container-lowest focus-within:shadow-sm transition-all">
+<div class="flex items-center gap-1.5 pr-2 shrink-0">
+<span class="text-[16px]">🇬🇭</span>
+<span class="font-body-compact text-body-compact font-semibold text-primary-container">+233</span>
+</div>
+<div class="w-px h-5 bg-outline-variant shrink-0"></div>
+<input class="w-full bg-transparent font-body-regular text-body-regular text-on-surface outline-none placeholder:text-text-muted" id="custPhone" placeholder="055 459 2486" type="tel" value="055 459 2486"/>
+</div>
+<span class="font-label-caption text-label-caption text-text-muted">Our dispatch technician will reach out directly on this line.</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-btn text-[13px] text-primary-container" for="custEmail">Email Address <span class="font-normal text-text-muted">(Optional)</span></label>
+<div class="flex items-center bg-background-subtle rounded-lg px-3 py-2.5 gap-2 focus-within:bg-surface-container-lowest focus-within:shadow-sm transition-all">
+<span class="material-symbols-outlined text-[20px] text-text-muted">mail</span>
+<input class="w-full bg-transparent font-body-regular text-body-regular text-on-surface outline-none placeholder:text-text-muted" id="custEmail" placeholder="name@example.com" type="email"/>
+</div>
+</div>
+</section>
+<!-- Card 2: Delivery Method & Location -->
+<section class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center gap-2">
+<div class="w-7 h-7 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-bold text-[13px]">
+          2
+        </div>
+<h3 class="font-headline-sm text-headline-sm text-primary-container">Delivery Method</h3>
+</div>
+<!-- Segmented Selection Buttons -->
+<div class="grid grid-cols-2 gap-space-xs mt-1">
+<button class="flex flex-col items-center justify-center p-3 rounded-xl bg-primary-container text-on-primary shadow-sm text-center transition-all" id="btnMethodDelivery" onclick="selectDeliveryMethod('delivery')" type="button">
+<div class="flex items-center gap-1.5 mb-1">
+<span class="material-symbols-outlined text-[20px]">local_shipping</span>
+<span class="font-label-btn text-[14px]">Direct Delivery</span>
+</div>
+<span class="font-label-caption text-[11px] text-primary-fixed-dim">To door or mechanic shop</span>
+</button>
+<button class="flex flex-col items-center justify-center p-3 rounded-xl bg-surface-container-low text-primary-container text-center transition-all" id="btnMethodPickup" onclick="selectDeliveryMethod('pickup')" type="button">
+<div class="flex items-center gap-1.5 mb-1">
+<span class="material-symbols-outlined text-[20px]">storefront</span>
+<span class="font-label-btn text-[14px]">Store Pickup</span>
+</div>
+<span class="font-label-caption text-[11px] text-text-muted">Accra or Kumasi Hub</span>
+</button>
+</div>
+<!-- Delivery Location Form Container -->
+<div class="flex flex-col gap-space-sm mt-1" id="deliveryFields">
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-btn text-[13px] text-primary-container" for="destRegion">Region <span class="text-error">*</span></label>
+<div class="relative bg-background-subtle rounded-lg px-3 py-2.5 flex items-center">
+<select class="w-full bg-transparent font-body-regular text-body-regular text-on-surface outline-none appearance-none pr-8" id="destRegion">
+<option selected="" value="Greater Accra">Greater Accra Region</option>
+<option value="Ashanti">Ashanti Region (Kumasi)</option>
+<option value="Western">Western Region (Takoradi)</option>
+<option value="Central">Central Region (Cape Coast)</option>
+<option value="Eastern">Eastern Region (Koforidua)</option>
+<option value="Northern">Northern Region (Tamale)</option>
+</select>
+<span class="material-symbols-outlined text-[20px] text-text-muted absolute right-3 pointer-events-none">arrow_drop_down</span>
+</div>
+</div>
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-btn text-[13px] text-primary-container" for="destTown">City / Town <span class="text-error">*</span></label>
+<div class="flex items-center bg-background-subtle rounded-lg px-3 py-2.5 gap-2 focus-within:bg-surface-container-lowest focus-within:shadow-sm">
+<span class="material-symbols-outlined text-[20px] text-text-muted">location_city</span>
+<input class="w-full bg-transparent font-body-regular text-body-regular text-on-surface outline-none placeholder:text-text-muted" id="destTown" placeholder="e.g. Spintex, East Legon, or Adum" type="text" value="Spintex Road, Accra"/>
+</div>
+</div>
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-btn text-[13px] text-primary-container" for="destAddress">Street or Digital Address (GhanaPost GPS)</label>
+<div class="flex items-center bg-background-subtle rounded-lg px-3 py-2.5 gap-2 focus-within:bg-surface-container-lowest focus-within:shadow-sm">
+<span class="material-symbols-outlined text-[20px] text-text-muted">pin_drop</span>
+<input class="w-full bg-transparent font-body-regular text-body-regular text-on-surface outline-none placeholder:text-text-muted" id="destAddress" placeholder="e.g. GS-0123-4567 or Baatsona Total" type="text"/>
+</div>
+</div>
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-btn text-[13px] text-primary-container" for="destLandmark">Prominent Landmark</label>
+<div class="flex items-center bg-background-subtle rounded-lg px-3 py-2.5 gap-2 focus-within:bg-surface-container-lowest focus-within:shadow-sm">
+<span class="material-symbols-outlined text-[20px] text-text-muted">signpost</span>
+<input class="w-full bg-transparent font-body-regular text-body-regular text-on-surface outline-none placeholder:text-text-muted" id="destLandmark" placeholder="e.g. Opposite Shell Fuel Station" type="text"/>
+</div>
+</div>
+</div>
+<!-- Store Pickup Info Box (Hidden by default, toggled via JS) -->
+<div class="hidden p-3 rounded-lg bg-surface-container-low flex flex-col gap-2" id="pickupInfo">
+<span class="font-label-btn text-[13px] text-primary-container font-semibold">Available Pickup Hubs:</span>
+<div class="flex items-start gap-2 text-on-surface-variant font-body-compact text-[13px]">
+<span class="material-symbols-outlined text-[18px] text-secondary-container mt-0.5">location_on</span>
+<div>
+<strong class="text-primary-container">Accra Central Hub:</strong> Abossey Okai Spare Parts Belt, Store #14B (Mon - Sat: 8:00 AM - 5:30 PM)
+          </div>
+</div>
+<div class="flex items-start gap-2 text-on-surface-variant font-body-compact text-[13px]">
+<span class="material-symbols-outlined text-[18px] text-secondary-container mt-0.5">location_on</span>
+<div>
+<strong class="text-primary-container">Kumasi Suame Hub:</strong> Suame Magazine Zone 2, Block C (Mon - Sat: 8:30 AM - 5:00 PM)
+          </div>
+</div>
+</div>
+</section>
+<!-- Card 3: Vehicle & Order Notes -->
+<section class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-7 h-7 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-bold text-[13px]">
+            3
+          </div>
+<h3 class="font-headline-sm text-headline-sm text-primary-container">Vehicle / Fitment Notes</h3>
+</div>
+<span class="font-label-caption text-label-caption text-text-muted">Optional</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-caption text-label-caption text-text-muted" for="orderNotes">
+          Provide your vehicle details (Make, Model, Year, Engine Size, or Chassis/VIN) to let our master mechanics confirm 100% fitment before dispatch.
+        </label>
+<textarea class="w-full bg-background-subtle rounded-lg p-3 font-body-regular text-body-regular text-on-surface outline-none resize-none focus:bg-surface-container-lowest focus:shadow-sm" id="orderNotes" placeholder="e.g. 2016 Toyota Corolla 1.8L LE American spec, Automatic transmission. Please check brake disc diameter." rows="3">2016 Toyota Corolla 1.8L LE American spec, automatic transmission.</textarea>
+</div>
+</section>
+<!-- Trust & Process Guide ("What Happens Next?") -->
+<section class="bg-surface-container-low p-space-md rounded-xl flex flex-col gap-space-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[22px] text-secondary-container">route</span>
+<h3 class="font-headline-sm text-headline-sm text-primary-container">How AutoVault WhatsApp Checkout Works</h3>
+</div>
+<div class="flex flex-col gap-3 mt-1">
+<div class="flex items-start gap-3">
+<div class="w-6 h-6 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-bold text-[11px] shrink-0 mt-0.5">
+            1
+          </div>
+<div>
+<h4 class="font-label-btn text-[14px] text-primary-container leading-snug">Instant Order Dispatch</h4>
+<p class="font-body-compact text-[13px] text-text-muted">
+              Clicking below opens WhatsApp with a pre-typed bill of materials, OEM part numbers, and your address.
+            </p>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<div class="w-6 h-6 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-bold text-[11px] shrink-0 mt-0.5">
+            2
+          </div>
+<div>
+<h4 class="font-label-btn text-[14px] text-primary-container leading-snug">Fitment Verification</h4>
+<p class="font-body-compact text-[13px] text-text-muted">
+              An assigned AutoVault parts specialist cross-checks inventory and confirms exact car compatibility.
+            </p>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<div class="w-6 h-6 rounded-full bg-whatsapp-green text-on-tertiary flex items-center justify-center font-bold text-[11px] shrink-0 mt-0.5">
+            3
+          </div>
+<div>
+<h4 class="font-label-btn text-[14px] text-primary-container leading-snug">Same-Day Dispatch &amp; Delivery</h4>
+<p class="font-body-compact text-[13px] text-text-muted">
+              Agree on local courier delivery (or pickup) and complete payment safely via MTN MoMo, Telecel Cash, or upon inspection.
+            </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Direct Support Snippet -->
+<div class="flex items-center justify-center gap-2 py-2 text-text-muted font-body-compact text-body-compact">
+<span class="material-symbols-outlined text-[18px]">support_agent</span>
+<span>Need urgent help? Call <a class="font-semibold text-primary-container underline" href="tel:+233554592486">+233 55 459 2486</a></span>
+</div>
+</div>
+<!-- Sticky Bottom Action Bar -->
+<div class="fixed bottom-0 inset-x-0 z-40 bg-surface-container-lowest/95 backdrop-blur-md px-gutter py-3 shadow-[0_-4px_16px_rgba(10,20,38,0.08)] pb-safe">
+<div class="flex items-center justify-between gap-space-sm max-w-[600px] mx-auto">
+<div class="flex flex-col min-w-[110px]">
+<span class="font-label-caption text-[11px] text-text-muted uppercase tracking-wider font-semibold">Estimated Total</span>
+<div class="flex items-baseline gap-1">
+<span class="font-price-lg text-price-lg text-primary-container leading-none">GH₵1,400</span>
+<span class="font-label-caption text-[11px] text-text-muted">.00</span>
+</div>
+<span class="font-label-caption text-[10px] text-status-warning leading-none mt-0.5">+ local delivery</span>
+</div>
+<!-- Action Button triggering WhatsApp -->
+<a class="flex-1 h-12 bg-whatsapp-green hover:bg-[#20ba5a] active:scale-[0.98] transition-all rounded-xl text-on-tertiary font-label-btn text-label-btn flex items-center justify-center gap-2 shadow-sm" href="https://wa.me/233554592486?text=Hello%20AutoVault%20Ghana%2C%20I%20would%20like%20to%20order%3A%0A1.%20Bosch%20Brake%20Pads%20Set%20(Qty%202%2C%20GH%E2%82%B5700)%0A2.%20Denso%20Oil%20Filter%20(Qty%201%2C%20GH%E2%82%B580)%0A3.%20KYB%20Shock%20Absorber%20(Qty%201%2C%20GH%E2%82%B5620)%0ATotal%3A%20GH%E2%82%B51%2C400.00%0ACustomer%3A%20Kwame%20Mensah%0APhone%3A%20%2B233554592486%0ALocation%3A%20Spintex%20Road%2C%20Accra%0AVehicle%3A%202016%20Toyota%20Corolla%201.8L" id="btnWhatsAppOrder" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[22px]">chat</span>
+<span>Continue to WhatsApp</span>
+</a>
+</div>
+</div>
+</div>
+<script>
+  function toggleSummaryAccordion() {
+    var content = document.getElementById('summaryContent');
+    var arrow = document.getElementById('summaryArrow');
+    if (content.classList.contains('hidden')) {
+      content.classList.remove('hidden');
+      arrow.textContent = 'expand_less';
+    } else {
+      content.classList.add('hidden');
+      arrow.textContent = 'expand_more';
+    }
+  }
+
+  function selectDeliveryMethod(method) {
+    var btnDelivery = document.getElementById('btnMethodDelivery');
+    var btnPickup = document.getElementById('btnMethodPickup');
+    var deliveryFields = document.getElementById('deliveryFields');
+    var pickupInfo = document.getElementById('pickupInfo');
+
+    if (method === 'delivery') {
+      btnDelivery.className = 'flex flex-col items-center justify-center p-3 rounded-xl bg-primary-container text-on-primary shadow-sm text-center transition-all';
+      btnPickup.className = 'flex flex-col items-center justify-center p-3 rounded-xl bg-surface-container-low text-primary-container text-center transition-all';
+      deliveryFields.classList.remove('hidden');
+      pickupInfo.classList.add('hidden');
+    } else {
+      btnPickup.className = 'flex flex-col items-center justify-center p-3 rounded-xl bg-primary-container text-on-primary shadow-sm text-center transition-all';
+      btnDelivery.className = 'flex flex-col items-center justify-center p-3 rounded-xl bg-surface-container-low text-primary-container text-center transition-all';
+      deliveryFields.classList.add('hidden');
+      pickupInfo.classList.remove('hidden');
+    }
+    updateWhatsAppLink();
+  }
+
+  function updateWhatsAppLink() {
+    var name = encodeURIComponent(document.getElementById('custName')?.value || 'Valued Customer');
+    var phone = encodeURIComponent(document.getElementById('custPhone')?.value || '+233 55 459 2486');
+    var town = encodeURIComponent(document.getElementById('destTown')?.value || 'Accra');
+    var notes = encodeURIComponent(document.getElementById('orderNotes')?.value || 'Standard spec');
+
+    var text = "Hello AutoVault Parts,%0A%0AI want to complete my order:%0A" +
+               "- 2x Bosch Brake Pads Set (GH₵700)%0A" +
+               "- 1x Denso Oil Filter (GH₵80)%0A" +
+               "- 1x KYB Shock Absorber (GH₵620)%0A" +
+               "Parts Subtotal: GH₵1,400.00%0A%0A" +
+               "Customer: " + name + "%0A" +
+               "Contact: " + phone + "%0A" +
+               "Location: " + town + "%0A" +
+               "Car/Notes: " + notes;
+
+    var btn = document.getElementById('btnWhatsAppOrder');
+    if (btn) {
+      btn.href = "https://wa.me/233554592486?text=" + text;
+    }
+  }
+
+  // Update dynamic links on text entry
+  ['custName', 'custPhone', 'destTown', 'orderNotes'].forEach(function(id) {
+    var el = document.getElementById(id);
+    if (el) {
+      el.addEventListener('input', updateWhatsAppLink);
+    }
+  });
+</script><footer class="mt-space-2xl bg-surface-container-lowest px-gutter py-space-xl shadow-[0_1px_8px_rgba(10,20,38,0.04)]"><div class="flex flex-col gap-space-md"><div class="flex items-center gap-space-xs"><img alt="AutoVault Automotive Parts Logo.png" class="h-7 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrC6hHPol3muMPufgA6KJ1gBWeqcQ0Qbbki6yPT8veIY6oeC2L80nhg7OLzEYVGa-XPEYT7st0k-WfFXRSDy2CeqnwCQ-xrNVAfaBWEwZam0cBTcVeFD6iBdAPwWqy0mgjcp8TMmDufr2RfQ8eCwYdgv1vARz-jgPEII-u4l2v9pqBs7a_wc0YeD0DL9Z5aCtaDEc0H0F5TvVUIE_QfBfkQJXR2kNVky8ncuMgE0RprGogC1UEqbVw6_MGEy"/><div class="flex flex-col"><span class="font-product-title text-product-title text-primary-container leading-none">AutoVault Parts</span><span class="font-label-caption text-label-caption text-text-muted mt-1">OEM Ghana Vehicle Hub</span></div></div><div class="flex flex-col gap-space-xs font-body-compact text-body-compact text-on-surface-variant"><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[18px] text-whatsapp-green shrink-0">call</span><a class="font-medium text-primary-container hover:underline" href="tel:+233554592486">+233 55 459 2486</a></div><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[18px] text-secondary-container shrink-0">mail</span><a class="hover:underline" href="mailto:nanakwame4160@gmail.com">nanakwame4160@gmail.com</a></div><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[18px] text-text-muted shrink-0">location_on</span><span>Accra &amp; Kumasi, Ghana</span></div></div></div></footer></main></body></html>

@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"outline":"#75777e","inverse-primary":"#bac6e6","on-secondary-fixed":"#351000","on-primary-fixed-variant":"#3a4761","tertiary":"#000401","error":"#ba1a1a","status-warning":"#B76E00","on-error-container":"#93000a","on-error":"#ffffff","surface-dim":"#d1daee","surface":"#f9f9ff","surface-container-low":"#f0f3ff","on-surface":"#131c2a","on-background":"#131c2a","surface-variant":"#dae3f7","background-subtle":"#F7F8FA","whatsapp-green":"#25D366","error-container":"#ffdad6","on-tertiary-fixed":"#00210e","primary":"#00030f","on-tertiary-container":"#32975b","orange-hover":"#E85F00","surface-tint":"#525e7a","on-tertiary":"#ffffff","on-surface-variant":"#45474d","surface-bright":"#f9f9ff","on-primary":"#ffffff","secondary-fixed":"#ffdbcc","border-divider":"#E8ECF1","on-tertiary-fixed-variant":"#00522b","deep-navy":"#0A1426","primary-container":"#101d35","primary-fixed":"#d8e2ff","tertiary-fixed":"#94f7b2","inverse-on-surface":"#ecf1ff","tertiary-container":"#00230f","on-primary-container":"#7985a2","text-muted":"#667085","primary-fixed-dim":"#bac6e6","secondary":"#a04100","secondary-container":"#fe6b00","surface-container-high":"#dfe8fd","on-secondary":"#ffffff","surface-container-highest":"#dae3f7","background":"#f9f9ff","on-secondary-container":"#572000","inverse-surface":"#283140","surface-container-lowest":"#ffffff","on-primary-fixed":"#0e1b33","tertiary-fixed-dim":"#78db98","surface-container":"#e7eeff","outline-variant":"#c5c6ce","status-error":"#C93636","on-secondary-fixed-variant":"#7a3000","secondary-fixed-dim":"#ffb693"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"gutter":"1rem","margin":"1rem","space-2xl":"3rem","space-md":"1rem","space-2xs":"0.25rem","space-3xl":"4rem","space-lg":"1.5rem","space-xs":"0.5rem","margin-desktop":"2rem","gutter-desktop":"1.5rem","space-sm":"0.75rem","space-xl":"2rem"},"fontFamily":{"headline-md":["Inter"],"headline-lg":["Inter"],"display-hero-mobile":["Inter"],"label-badge":["Inter"],"price-md":["Inter"],"label-caption":["Inter"],"label-btn":["Inter"],"price-lg":["Inter"],"product-title":["Inter"],"headline-sm":["Inter"],"display-hero":["Inter"],"spec-code":["Inter"],"body-regular":["Inter"],"body-compact":["Inter"],"headline-lg-mobile":["Inter"]},"fontSize":{"headline-md":["24px",{"lineHeight":"32px","fontWeight":"600"}],"headline-lg":["36px",{"lineHeight":"44px","letterSpacing":"-0.015em","fontWeight":"700"}],"display-hero-mobile":["32px",{"lineHeight":"40px","letterSpacing":"-0.01em","fontWeight":"800"}],"label-badge":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"600"}],"price-md":["18px",{"lineHeight":"24px","fontWeight":"700"}],"label-caption":["12px",{"lineHeight":"16px","fontWeight":"400"}],"label-btn":["15px",{"lineHeight":"20px","fontWeight":"600"}],"price-lg":["24px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"700"}],"product-title":["16px",{"lineHeight":"22px","fontWeight":"600"}],"headline-sm":["20px",{"lineHeight":"28px","fontWeight":"600"}],"display-hero":["48px",{"lineHeight":"56px","letterSpacing":"-0.02em","fontWeight":"800"}],"spec-code":["13px",{"lineHeight":"18px","letterSpacing":"0.03em","fontWeight":"500"}],"body-regular":["15px",{"lineHeight":"24px","fontWeight":"400"}],"body-compact":["14px",{"lineHeight":"20px","fontWeight":"400"}],"headline-lg-mobile":["26px",{"lineHeight":"34px","letterSpacing":"-0.01em","fontWeight":"700"}]}}}};</script></head><body class="bg-surface font-body-regular text-body-regular text-on-surface"><header class="fixed top-0 left-0 right-0 w-full z-50 bg-surface-container-lowest/95 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.06)]"><div class="h-20 max-w-[1240px] mx-auto px-gutter lg:px-margin-desktop flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-lg shrink-0"><a class="flex items-center gap-space-xs" data-path="home" href="#"><img alt="AutoVault Automotive Parts Logo.png" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrC6hHPol3muMPufgA6KJ1gBWeqcQ0Qbbki6yPT8veIY6oeC2L80nhg7OLzEYVGa-XPEYT7st0k-WfFXRSDy2CeqnwCQ-xrNVAfaBWEwZam0cBTcVeFD6iBdAPwWqy0mgjcp8TMmDufr2RfQ8eCwYdgv1vARz-jgPEII-u4l2v9pqBs7a_wc0YeD0DL9Z5aCtaDEc0H0F5TvVUIE_QfBfkQJXR2kNVky8ncuMgE0RprGogC1UEqbVw6_MGEy"/><span class="font-headline-sm text-headline-sm text-primary tracking-tight font-bold">AutoVault</span></a><nav class="hidden xl:flex items-center gap-space-lg" data-active-classes="text-secondary-container font-bold border-b-2 border-secondary-container"><a class="py-space-xs font-body-compact text-body-compact text-on-surface-variant hover:text-on-surface transition-colors" data-path="home" href="#">Home</a><a class="py-space-xs font-body-compact text-body-compact text-on-surface-variant hover:text-on-surface transition-colors" data-path="shop" href="#">Shop</a><a class="py-space-xs font-body-compact text-body-compact text-on-surface-variant hover:text-on-surface transition-colors" data-path="categories" href="#">Categories</a><a aria-current="page" class="py-space-xs transition-colors text-secondary-container font-bold border-b-2 border-secondary-container" data-path="find-parts" href="#">Find Parts</a><a class="py-space-xs font-body-compact text-body-compact text-on-surface-variant hover:text-on-surface transition-colors" data-path="about-us" href="#">About Us</a><a class="py-space-xs font-body-compact text-body-compact text-on-surface-variant hover:text-on-surface transition-colors" data-path="contact" href="#">Contact</a></nav></div><div class="flex items-center gap-space-sm flex-1 max-w-md justify-end"><div class="hidden md:flex items-center w-full max-w-xs relative"><input class="w-full h-10 pl-space-md pr-10 rounded-lg bg-surface-container-low text-on-surface font-body-compact text-body-compact placeholder-text-muted focus:outline-none focus:ring-2 focus:ring-secondary-container" placeholder="Search part, OEM or model..." type="text"/><span class="material-symbols-outlined text-text-muted absolute right-3 pointer-events-none text-[20px]">search</span></div><a class="hidden sm:inline-flex items-center gap-space-xs bg-whatsapp-green text-on-primary px-space-md h-10 rounded-lg font-label-btn text-label-btn hover:bg-on-tertiary-container transition-colors shadow-sm shrink-0" href="https://wa.me/233554592486" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[18px]">chat</span><span>WhatsApp</span></a><a aria-label="Cart with 2 items" class="relative p-space-xs text-on-surface hover:text-secondary transition-colors shrink-0" data-path="cart" href="#"><span class="material-symbols-outlined text-[26px]">shopping_cart</span><span class="absolute top-0 right-0 bg-secondary-container text-on-primary font-label-badge text-label-badge rounded-full w-5 h-5 flex items-center justify-center font-bold">2</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface"><div class="flex flex-col w-full">
+<!-- 1. BREADCRUMB -->
+<section class="w-full bg-surface-container-low/60 border-b border-border-divider/60 py-space-sm">
+<div class="max-w-[1240px] mx-auto px-gutter lg:px-margin-desktop flex items-center gap-space-xs text-body-compact font-body-compact text-text-muted">
+<a class="hover:text-primary transition-colors flex items-center gap-1" data-path="home" href="#">
+<span class="material-symbols-outlined text-[16px]">home</span>
+<span>Home</span>
+</a>
+<span class="material-symbols-outlined text-[14px] text-outline-variant">chevron_right</span>
+<span class="text-primary font-semibold">Find Parts</span>
+</div>
+</section>
+<!-- 2. HERO SECTION -->
+<section class="w-full bg-surface-container-lowest relative overflow-hidden py-space-xl lg:py-space-2xl">
+<div class="max-w-[1240px] mx-auto px-gutter lg:px-margin-desktop grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
+<!-- Left Column: Copy & Value Proposition -->
+<div class="lg:col-span-7 flex flex-col gap-space-md">
+<div class="inline-flex items-center gap-space-xs px-space-sm py-space-2xs rounded-full bg-secondary-fixed/50 text-secondary w-fit font-label-badge text-label-badge uppercase tracking-wider">
+<span class="w-2 h-2 rounded-full bg-secondary-container"></span>
+<span>Vehicle Parts Finder</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg lg:text-[44px] lg:leading-[52px] text-primary-container tracking-tight">
+          Find the Right Parts for Your Vehicle.
+        </h1>
+<p class="font-body-regular text-body-regular text-text-muted max-w-xl">
+          Select your vehicle details to explore spare parts that match your car. Not sure which OEM reference or chassis code you need? Our Accra &amp; Kumasi engineering team is ready to verify your exact fitment.
+        </p>
+<!-- Trust Badges -->
+<div class="flex flex-wrap items-center gap-y-space-xs gap-x-space-md pt-space-xs text-on-surface-variant font-body-compact text-body-compact">
+<div class="flex items-center gap-space-xs bg-background-subtle px-space-sm py-space-xs rounded-lg shadow-sm">
+<span class="material-symbols-outlined text-secondary-container text-[20px]">local_shipping</span>
+<span>Accra &amp; Kumasi Depot Dispatch</span>
+</div>
+<div class="flex items-center gap-space-xs bg-background-subtle px-space-sm py-space-xs rounded-lg shadow-sm">
+<span class="material-symbols-outlined text-on-tertiary-container text-[20px]">verified</span>
+<span>Mechanic Pre-Fitment Check</span>
+</div>
+<div class="flex items-center gap-space-xs bg-background-subtle px-space-sm py-space-xs rounded-lg shadow-sm">
+<span class="material-symbols-outlined text-whatsapp-green text-[20px]">chat</span>
+<span>Instant WhatsApp Consultation</span>
+</div>
+</div>
+</div>
+<!-- Right Column: Visual Showcase -->
+<div class="lg:col-span-5 relative">
+<div class="relative w-full aspect-[4/3] rounded-2xl overflow-hidden bg-primary-container shadow-xl">
+<!-- Sleek dark theme automotive render mockup visual element -->
+<div class="absolute inset-0 bg-gradient-to-tr from-deep-navy via-primary-container to-surface-tint/20"></div>
+<div class="absolute -right-12 -bottom-12 w-64 h-64 rounded-full bg-secondary-container/20 blur-3xl"></div>
+<div class="relative z-10 w-full h-full p-space-md flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="px-space-sm py-1 bg-deep-navy/80 text-on-primary text-label-badge font-label-badge rounded-md backdrop-blur-md flex items-center gap-1">
+<span class="material-symbols-outlined text-secondary-container text-[16px]">tune</span>
+                Exact Specs Engine
+              </span>
+<span class="px-space-sm py-1 bg-whatsapp-green/20 text-whatsapp-green text-label-badge font-label-badge rounded-md font-semibold">
+                Direct Sync Ghana
+              </span>
+</div>
+<!-- Stylized schematic graphic -->
+<div class="flex items-center justify-center py- space-sm">
+<svg class="w-48 h-32 text-on-primary/10" fill="none" stroke="currentColor" viewbox="0 0 200 120">
+<path d="M20 90 L40 90 L50 60 L80 50 L140 50 L160 70 L180 70 L190 90" stroke-linecap="round" stroke-width="2.5"></path>
+<circle class="text-secondary-container" cx="55" cy="90" fill="none" r="14" stroke="currentColor" stroke-width="2"></circle>
+<circle class="text-secondary-container" cx="155" cy="90" fill="none" r="14" stroke="currentColor" stroke-width="2"></circle>
+<path d="M70 60 L145 60" stroke-dasharray="4 4" stroke-width="1.5"></path>
+</svg>
+</div>
+<!-- Floating Pill Callout -->
+<div class="bg-surface-container-lowest/95 backdrop-blur-sm p-space-sm rounded-xl shadow-lg flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<div class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[20px]">verified</span>
+</div>
+<div>
+<h4 class="font-product-title text-[13px] leading-tight text-primary">Engineered Fitment Verified</h4>
+<p class="font-label-caption text-label-caption text-text-muted">Over 14,000 Verified Ghanaian Vin Matches</p>
+</div>
+</div>
+<span class="text-secondary-container font-bold text-[14px]">100%</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. MAIN VEHICLE FINDER CARD -->
+<section class="w-full relative z-20 px-gutter lg:px-margin-desktop -mt-8">
+<div class="max-w-[1240px] mx-auto bg-surface-container-lowest rounded-2xl p-space-md lg:p-space-xl shadow-[0_8px_30px_rgb(0,0,0,0.08)]">
+<!-- Card Header -->
+<div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-space-sm pb-space-lg">
+<div class="flex items-center gap-space-sm">
+<div class="w-12 h-12 rounded-xl bg-surface-container-low text-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[28px]">directions_car</span>
+</div>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-primary-container">Tell Us About Your Vehicle</h2>
+<p class="font-body-compact text-body-compact text-text-muted">Choose your vehicle details below to narrow down authentic spare parts in stock.</p>
+</div>
+</div>
+<!-- Right-side indicator -->
+<div class="inline-flex items-center gap-space-xs bg-surface-container-low px-space-sm py-space-xs rounded-full">
+<span class="w-2.5 h-2.5 rounded-full bg-whatsapp-green animate-pulse"></span>
+<span class="font-label-badge text-label-badge text-primary-container font-semibold">Active: Toyota Corolla 2015 1.8L</span>
+</div>
+</div>
+<!-- Vehicle Selection Form Fields Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Field 1: Vehicle Make -->
+<div class="flex flex-col gap-space-2xs">
+<label class="font-label-btn text-label-btn text-primary-container flex items-center gap-1">
+<span>Vehicle Make</span>
+<span class="text-secondary-container">*</span>
+</label>
+<div class="relative">
+<select class="w-full h-12 pl-space-md pr-10 rounded-lg bg-background-subtle text-primary font-body-compact text-body-compact focus:outline-none focus:ring-2 focus:ring-secondary-container appearance-none cursor-pointer" id="finderMake">
+<option selected="" value="toyota">Toyota</option>
+<option value="honda">Honda</option>
+<option value="nissan">Nissan</option>
+<option value="hyundai">Hyundai</option>
+<option value="kia">Kia</option>
+<option value="mercedes">Mercedes-Benz</option>
+<option value="bmw">BMW</option>
+<option value="volkswagen">Volkswagen</option>
+<option value="ford">Ford</option>
+<option value="mitsubishi">Mitsubishi</option>
+<option value="mazda">Mazda</option>
+<option value="lexus">Lexus</option>
+</select>
+<span class="material-symbols-outlined text-text-muted absolute right-3 top-3 pointer-events-none text-[22px]">keyboard_arrow_down</span>
+</div>
+</div>
+<!-- Field 2: Vehicle Model -->
+<div class="flex flex-col gap-space-2xs">
+<label class="font-label-btn text-label-btn text-primary-container flex items-center gap-1">
+<span>Vehicle Model</span>
+<span class="text-secondary-container">*</span>
+</label>
+<div class="relative">
+<select class="w-full h-12 pl-space-md pr-10 rounded-lg bg-background-subtle text-primary font-body-compact text-body-compact focus:outline-none focus:ring-2 focus:ring-secondary-container appearance-none cursor-pointer" id="finderModel">
+<option selected="" value="corolla">Corolla</option>
+<option value="camry">Camry</option>
+<option value="yaris">Yaris</option>
+<option value="rav4">RAV4</option>
+<option value="hilux">Hilux</option>
+<option value="land-cruiser">Land Cruiser</option>
+</select>
+<span class="material-symbols-outlined text-text-muted absolute right-3 top-3 pointer-events-none text-[22px]">keyboard_arrow_down</span>
+</div>
+</div>
+<!-- Field 3: Manufacturing Year -->
+<div class="flex flex-col gap-space-2xs">
+<label class="font-label-btn text-label-btn text-primary-container flex items-center gap-1">
+<span>Year</span>
+<span class="text-secondary-container">*</span>
+</label>
+<div class="relative">
+<select class="w-full h-12 pl-space-md pr-10 rounded-lg bg-background-subtle text-primary font-body-compact text-body-compact focus:outline-none focus:ring-2 focus:ring-secondary-container appearance-none cursor-pointer" id="finderYear">
+<option value="2026">2026</option>
+<option value="2025">2025</option>
+<option value="2024">2024</option>
+<option value="2023">2023</option>
+<option value="2022">2022</option>
+<option value="2021">2021</option>
+<option value="2020">2020</option>
+<option value="2019">2019</option>
+<option value="2018">2018</option>
+<option value="2017">2017</option>
+<option value="2016">2016</option>
+<option selected="" value="2015">2015</option>
+<option value="2014">2014</option>
+<option value="2013">2013</option>
+<option value="2012">2012</option>
+<option value="2011">2011</option>
+<option value="2010">2010</option>
+<option value="2005">2005 - 2009</option>
+<option value="2000">2000 - 2004</option>
+</select>
+<span class="material-symbols-outlined text-text-muted absolute right-3 top-3 pointer-events-none text-[22px]">keyboard_arrow_down</span>
+</div>
+</div>
+<!-- Field 4: Engine Type -->
+<div class="flex flex-col gap-space-2xs">
+<label class="font-label-btn text-label-btn text-primary-container flex items-center justify-between">
+<span>Engine Type</span>
+<span class="text-text-muted font-label-caption text-label-caption">(Optional)</span>
+</label>
+<div class="relative">
+<select class="w-full h-12 pl-space-md pr-10 rounded-lg bg-background-subtle text-primary font-body-compact text-body-compact focus:outline-none focus:ring-2 focus:ring-secondary-container appearance-none cursor-pointer" id="finderEngine">
+<option selected="" value="1.8p">1.8L Petrol (Dual VVT-i)</option>
+<option value="1.3p">1.3L Petrol</option>
+<option value="1.5p">1.5L Petrol</option>
+<option value="1.6p">1.6L Petrol</option>
+<option value="2.0p">2.0L Petrol</option>
+<option value="2.5p">2.5L Petrol</option>
+<option value="2.0d">2.0L Diesel (D-4D)</option>
+<option value="2.5d">2.5L Diesel</option>
+<option value="unsure">Other / Not Sure</option>
+</select>
+<span class="material-symbols-outlined text-text-muted absolute right-3 top-3 pointer-events-none text-[22px]">keyboard_arrow_down</span>
+</div>
+</div>
+</div>
+<!-- Helper note -->
+<div class="mt-space-md p-space-sm rounded-lg bg-surface-container-low flex items-start gap-space-xs text-on-surface-variant font-body-compact text-body-compact">
+<span class="material-symbols-outlined text-secondary-container text-[18px] shrink-0 mt-0.5">info</span>
+<span>
+          If you are unsure about your engine type or chassis code, you can leave this field unselected or share your VIN/picture with our Accra technical team on WhatsApp.
+        </span>
+</div>
+<!-- Action Row -->
+<div class="mt-space-lg flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-space-md pt-space-sm border-t border-border-divider/50">
+<div class="flex items-center gap-space-md">
+<button class="inline-flex items-center justify-center gap-space-xs bg-secondary-container hover:bg-orange-hover text-on-primary h-12 px-space-xl rounded-lg font-label-btn text-label-btn shadow-md transition-all active:scale-[0.98]" type="button">
+<span class="material-symbols-outlined text-[20px]">search</span>
+<span>Find Compatible Parts</span>
+</button>
+<button class="font-body-compact text-body-compact text-text-muted hover:text-primary-container px-space-xs transition-colors" type="button">
+            Clear Selection
+          </button>
+</div>
+<a class="inline-flex items-center gap-space-xs text-whatsapp-green font-label-btn text-label-btn hover:underline" href="https://wa.me/233554592486?text=Hello%20AutoVault%20Ghana,%20I%20need%20help%20confirming%20parts%20for%20my%20car" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">support_agent</span>
+<span>Need fitment help? Chat on WhatsApp</span>
+</a>
+</div>
+</div>
+</section>
+<!-- 4. EXAMPLE VEHICLE SEARCH RESULTS SECTION -->
+<section class="w-full py-space-3xl bg-surface">
+<div class="max-w-[1240px] mx-auto px-gutter lg:px-margin-desktop flex flex-col gap-space-lg">
+<!-- Section Header & Filter Tabs -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md pb-space-xs">
+<div class="flex flex-col gap-space-2xs">
+<div class="flex items-center gap-space-xs">
+<span class="px-space-xs py-0.5 rounded bg-primary-container text-on-primary font-label-badge text-label-badge uppercase">Example Search Results</span>
+<span class="font-label-badge text-label-badge text-text-muted">• Live Ghanaian Stock</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-primary-container">
+            Parts for Your Selected Vehicle
+          </h2>
+<div class="flex items-center gap-space-xs pt-1">
+<span class="px-space-sm py-1 rounded-md bg-secondary-fixed text-on-secondary-fixed font-semibold text-body-compact flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+              Toyota Corolla | 2015 | 1.8L Petrol
+            </span>
+</div>
+</div>
+<!-- Filter Sub-Tabs -->
+<div class="flex items-center gap-1 overflow-x-auto pb-2 md:pb-0 scrollbar-none">
+<button class="px-space-sm py-2 rounded-lg bg-primary-container text-on-primary font-label-btn text-[13px] shrink-0">
+            All Matching Parts (4)
+          </button>
+<button class="px-space-sm py-2 rounded-lg bg-surface-container-low text-on-surface-variant hover:text-primary font-label-btn text-[13px] shrink-0">
+            Brake Systems
+          </button>
+<button class="px-space-sm py-2 rounded-lg bg-surface-container-low text-on-surface-variant hover:text-primary font-label-btn text-[13px] shrink-0">
+            Filtration
+          </button>
+<button class="px-space-sm py-2 rounded-lg bg-surface-container-low text-on-surface-variant hover:text-primary font-label-btn text-[13px] shrink-0">
+            Suspension
+          </button>
+<button class="px-space-sm py-2 rounded-lg bg-surface-container-low text-on-surface-variant hover:text-primary font-label-btn text-[13px] shrink-0">
+            Ignition
+          </button>
+</div>
+</div>
+<!-- 4-Column Product Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Card 1: Brake Pads -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between group">
+<div class="flex flex-col gap-space-xs">
+<div class="relative w-full aspect-square rounded-lg bg-background-subtle p-space-sm flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300" data-alt="Close-up commercial product shot of Bosch high friction ceramic brake pads and slotted ventilated rotor set on clean reflective automotive photography studio surface, sharp metal details, neutral grey tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSE-PYqGOM9zNG6qKKca0tcojzj6UcKThgDlKIDPN3lXfuhRWHvyhxrGQkzHY18Ex2YTBXCpD7nIJ-7lVdYwaO7ruGbot30olakfThA2SomP2t99-58YkvmwZA63PSI0JenvV5yMVGuf2_Xy_5LplhmDxp8JyrVtTJf54xIVyFn-f7VuF-bjpWi0-1jWJX_M6QVD6K290ZbgxElHFidE8mP5dMua1BQrkGw7AmcyVH"/>
+<span class="absolute top-2 left-2 bg-primary-container text-on-primary font-label-badge text-[11px] px-2 py-0.5 rounded font-medium">BRAKE SYSTEMS</span>
+<span class="absolute bottom-2 right-2 bg-tertiary-fixed text-on-tertiary-container font-label-badge text-[11px] px-2 py-0.5 rounded-full font-bold flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-on-tertiary-container"></span>
+                In Stock
+              </span>
+</div>
+<div class="pt-space-2xs">
+<div class="flex items-center justify-between text-label-caption font-label-caption text-text-muted">
+<span class="uppercase tracking-wider font-semibold">Bosch</span>
+<span class="font-spec-code text-spec-code">AV-BRK-001</span>
+</div>
+<h3 class="font-product-title text-product-title text-primary-container mt-1 line-clamp-1">
+                Toyota Corolla Brake Pads
+              </h3>
+<p class="font-body-compact text-body-compact text-text-muted text-[13px] mt-0.5">
+                Fits Toyota Corolla 2010–2018 (Front)
+              </p>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm border-t border-border-divider/50 flex flex-col gap-space-sm">
+<div class="flex items-baseline justify-between">
+<span class="font-label-caption text-label-caption text-text-muted">Price</span>
+<span class="font-price-lg text-price-lg text-primary-container">GH₵ 350.00</span>
+</div>
+<div class="grid grid-cols-2 gap-space-xs">
+<button class="w-full h-10 rounded-lg bg-surface-container-low text-primary-container font-label-btn text-[13px] hover:bg-surface-container transition-colors" type="button">
+                View Details
+              </button>
+<button class="w-full h-10 rounded-lg bg-secondary-container hover:bg-orange-hover text-on-primary font-label-btn text-[13px] flex items-center justify-center gap-1 transition-colors shadow-sm" type="button">
+<span class="material-symbols-outlined text-[16px]">add_shopping_cart</span>
+<span>Add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 2: Engine Oil Filter -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between group">
+<div class="flex flex-col gap-space-xs">
+<div class="relative w-full aspect-square rounded-lg bg-background-subtle p-space-sm flex items-center justify-center overflow-hidden">
+<img alt="Engine Oil Filter and air filter assembly" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida/ALJJyrCZDMTrjVIF6XBSpZGJJUueLCE36TI15pm5rj0er_BBDi-_9MxxAcxt1acyBkFl-Mohvq0IU9VlEqzOLeBJbHzWI7ttTctO8fbcSbqRJdqaXO_Z1pbcYeqHRuUPD7g4qQFpXstzLmUO7ukAn88gLtBMRTdC-Keu_G4ua_OeB7YLxtBcOo2ztRnm92DalgbAAD_jWPMZ0_qark1WlrWIyCNeGhxoZ-1gUmvEpmYbm9dD"/>
+<span class="absolute top-2 left-2 bg-primary-container text-on-primary font-label-badge text-[11px] px-2 py-0.5 rounded font-medium">FILTERS</span>
+<span class="absolute bottom-2 right-2 bg-tertiary-fixed text-on-tertiary-container font-label-badge text-[11px] px-2 py-0.5 rounded-full font-bold flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-on-tertiary-container"></span>
+                In Stock
+              </span>
+</div>
+<div class="pt-space-2xs">
+<div class="flex items-center justify-between text-label-caption font-label-caption text-text-muted">
+<span class="uppercase tracking-wider font-semibold">Denso</span>
+<span class="font-spec-code text-spec-code">AV-FLT-002</span>
+</div>
+<h3 class="font-product-title text-product-title text-primary-container mt-1 line-clamp-1">
+                Engine Oil Filter
+              </h3>
+<p class="font-body-compact text-body-compact text-text-muted text-[13px] mt-0.5">
+                Fits Dual VVT-i 1.6L/1.8L Engines
+              </p>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm border-t border-border-divider/50 flex flex-col gap-space-sm">
+<div class="flex items-baseline justify-between">
+<span class="font-label-caption text-label-caption text-text-muted">Price</span>
+<span class="font-price-lg text-price-lg text-primary-container">GH₵ 80.00</span>
+</div>
+<div class="grid grid-cols-2 gap-space-xs">
+<button class="w-full h-10 rounded-lg bg-surface-container-low text-primary-container font-label-btn text-[13px] hover:bg-surface-container transition-colors" type="button">
+                View Details
+              </button>
+<button class="w-full h-10 rounded-lg bg-secondary-container hover:bg-orange-hover text-on-primary font-label-btn text-[13px] flex items-center justify-center gap-1 transition-colors shadow-sm" type="button">
+<span class="material-symbols-outlined text-[16px]">add_shopping_cart</span>
+<span>Add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 3: Shock Absorber -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between group">
+<div class="flex flex-col gap-space-xs">
+<div class="relative w-full aspect-square rounded-lg bg-background-subtle p-space-sm flex items-center justify-center overflow-hidden">
+<img alt="Automotive suspension strut coilover" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida/ALJJyrBu5YkYdTNdiWzCsS7F96AMbHkYxilSDskQtKbV_YcWck6JNdssOGE7dsj7KDN1eJZKgxGM599IO9kAmyPYL0SG-8OEFqrztPi6EM-hwmR7iuYm-j0moV6f6FMm-_-KBx8VHR1M2iNOM5c3YgLB2PizT27A6g4EdEdURuWjPjxurj8sL2WV7_iTpr0nBS-gc8yxD6u_ZVSVeDitMT4uJvvevbJ8XQnzHdNqzlXt9C4pAQ"/>
+<span class="absolute top-2 left-2 bg-primary-container text-on-primary font-label-badge text-[11px] px-2 py-0.5 rounded font-medium">SUSPENSION</span>
+<span class="absolute bottom-2 right-2 bg-tertiary-fixed text-on-tertiary-container font-label-badge text-[11px] px-2 py-0.5 rounded-full font-bold flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-on-tertiary-container"></span>
+                In Stock
+              </span>
+</div>
+<div class="pt-space-2xs">
+<div class="flex items-center justify-between text-label-caption font-label-caption text-text-muted">
+<span class="uppercase tracking-wider font-semibold">KYB</span>
+<span class="font-spec-code text-spec-code">AV-SUS-003</span>
+</div>
+<h3 class="font-product-title text-product-title text-primary-container mt-1 line-clamp-1">
+                Front Shock Absorber
+              </h3>
+<p class="font-body-compact text-body-compact text-text-muted text-[13px] mt-0.5">
+                Fits Corolla E160/E170 Platform
+              </p>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm border-t border-border-divider/50 flex flex-col gap-space-sm">
+<div class="flex items-baseline justify-between">
+<span class="font-label-caption text-label-caption text-text-muted">Price</span>
+<span class="font-price-lg text-price-lg text-primary-container">GH₵ 620.00</span>
+</div>
+<div class="grid grid-cols-2 gap-space-xs">
+<button class="w-full h-10 rounded-lg bg-surface-container-low text-primary-container font-label-btn text-[13px] hover:bg-surface-container transition-colors" type="button">
+                View Details
+              </button>
+<button class="w-full h-10 rounded-lg bg-secondary-container hover:bg-orange-hover text-on-primary font-label-btn text-[13px] flex items-center justify-center gap-1 transition-colors shadow-sm" type="button">
+<span class="material-symbols-outlined text-[16px]">add_shopping_cart</span>
+<span>Add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 4: NGK Spark Plugs -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between group">
+<div class="flex flex-col gap-space-xs">
+<div class="relative w-full aspect-square rounded-lg bg-background-subtle p-space-sm flex items-center justify-center overflow-hidden">
+<img alt="Set of automotive iridium spark plugs" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida/ALJJyrD-mXl_SUbnd4BQ7NmYQ9tsELMj71GkqlaRgf5Ue1nau89ldjk5MrBPeq4JQokBChESPmyucBPb4MDkPkYMVuyV9_KmqYeyJ4fIjRu6zTWZ3YtOXQqL8Dq6jW9FJf4jhnQGGVcGSXj-N8awVX3wIM9COFd-Ku5P9BnCEyok1Ce9U29egtB2n5BNgYDGxl7rok2HSIJiHDP6WS-R5dCzq-GWAJxpN3C_wJy9W5iwrycoyQ"/>
+<span class="absolute top-2 left-2 bg-primary-container text-on-primary font-label-badge text-[11px] px-2 py-0.5 rounded font-medium">IGNITION</span>
+<span class="absolute bottom-2 right-2 bg-tertiary-fixed text-on-tertiary-container font-label-badge text-[11px] px-2 py-0.5 rounded-full font-bold flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-on-tertiary-container"></span>
+                In Stock
+              </span>
+</div>
+<div class="pt-space-2xs">
+<div class="flex items-center justify-between text-label-caption font-label-caption text-text-muted">
+<span class="uppercase tracking-wider font-semibold">NGK</span>
+<span class="font-spec-code text-spec-code">AV-ENG-004</span>
+</div>
+<h3 class="font-product-title text-product-title text-primary-container mt-1 line-clamp-1">
+                NGK Spark Plugs
+              </h3>
+<p class="font-body-compact text-body-compact text-text-muted text-[13px] mt-0.5">
+                Laser Iridium OEM Replacement (Set of 4)
+              </p>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm border-t border-border-divider/50 flex flex-col gap-space-sm">
+<div class="flex items-baseline justify-between">
+<span class="font-label-caption text-label-caption text-text-muted">Price</span>
+<span class="font-price-lg text-price-lg text-primary-container">GH₵ 180.00</span>
+</div>
+<div class="grid grid-cols-2 gap-space-xs">
+<button class="w-full h-10 rounded-lg bg-surface-container-low text-primary-container font-label-btn text-[13px] hover:bg-surface-container transition-colors" type="button">
+                View Details
+              </button>
+<button class="w-full h-10 rounded-lg bg-secondary-container hover:bg-orange-hover text-on-primary font-label-btn text-[13px] flex items-center justify-center gap-1 transition-colors shadow-sm" type="button">
+<span class="material-symbols-outlined text-[16px]">add_shopping_cart</span>
+<span>Add</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Fitment Disclaimer Alert Banner -->
+<div class="w-full p-space-md rounded-xl bg-secondary-fixed/40 text-on-secondary-fixed-variant flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-secondary text-[22px] shrink-0 mt-0.5">warning</span>
+<div class="text-body-compact font-body-compact">
+<strong class="font-semibold text-primary-container">Important Fitment Notice:</strong>
+          Product compatibility should be confirmed before ordering. Contact AutoVault on WhatsApp (<a class="font-semibold text-secondary-container hover:underline" href="https://wa.me/233554592486">+233 55 459 2486</a>) if you need assistance identifying or verifying the exact part number for your specific chassis assembly.
+        </div>
+</div>
+</div>
+</section>
+<!-- 5. BROWSE BY PART CATEGORY SECTION -->
+<section class="w-full py-space-3xl bg-surface-container-low/40">
+<div class="max-w-[1240px] mx-auto px-gutter lg:px-margin-desktop flex flex-col gap-space-xl">
+<div class="flex flex-col gap-space-2xs text-left max-w-2xl">
+<span class="font-label-badge text-label-badge text-secondary font-semibold uppercase tracking-wider">Catalogue Matrix</span>
+<h2 class="font-headline-lg text-headline-lg text-primary-container">
+          Or Browse by Part Category
+        </h2>
+<p class="font-body-regular text-body-regular text-text-muted">
+          Explore our main spare parts categories to find precision-engineered components across all vehicle models.
+        </p>
+</div>
+<!-- 8-Card Grid (4 cols on desktop) -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- 1. Engine Parts -->
+<a class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm hover:shadow-md transition-all group flex flex-col justify-between" data-path="shop" href="#">
+<div class="flex flex-col gap-space-xs">
+<div class="w-12 h-12 rounded-lg bg-surface-container-low text-primary-container flex items-center justify-center group-hover:bg-secondary-container group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-[26px]">engineering</span>
+</div>
+<h3 class="font-product-title text-product-title text-primary-container group-hover:text-secondary-container transition-colors">
+              Engine Parts
+            </h3>
+<p class="font-body-compact text-body-compact text-text-muted">
+              Pistons, cylinder heads, timing belts, engine mounts, gaskets.
+            </p>
+</div>
+<div class="pt-space-md flex items-center text-secondary-container font-label-btn text-[13px] group-hover:translate-x-1 transition-transform">
+<span>Explore Category</span>
+<span class="material-symbols-outlined text-[16px] ml-1">arrow_forward</span>
+</div>
+</a>
+<!-- 2. Brake Systems -->
+<a class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm hover:shadow-md transition-all group flex flex-col justify-between" data-path="shop" href="#">
+<div class="flex flex-col gap-space-xs">
+<div class="w-12 h-12 rounded-lg bg-surface-container-low text-primary-container flex items-center justify-center group-hover:bg-secondary-container group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-[26px]">disc_full</span>
+</div>
+<h3 class="font-product-title text-product-title text-primary-container group-hover:text-secondary-container transition-colors">
+              Brake Systems
+            </h3>
+<p class="font-body-compact text-body-compact text-text-muted">
+              Ceramic pads, ventilated rotors, brake calipers, ABS sensors.
+            </p>
+</div>
+<div class="pt-space-md flex items-center text-secondary-container font-label-btn text-[13px] group-hover:translate-x-1 transition-transform">
+<span>Explore Category</span>
+<span class="material-symbols-outlined text-[16px] ml-1">arrow_forward</span>
+</div>
+</a>
+<!-- 3. Suspension & Steering -->
+<a class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm hover:shadow-md transition-all group flex flex-col justify-between" data-path="shop" href="#">
+<div class="flex flex-col gap-space-xs">
+<div class="w-12 h-12 rounded-lg bg-surface-container-low text-primary-container flex items-center justify-center group-hover:bg-secondary-container group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-[26px]">height</span>
+</div>
+<h3 class="font-product-title text-product-title text-primary-container group-hover:text-secondary-container transition-colors">
+              Suspension &amp; Steering
+            </h3>
+<p class="font-body-compact text-body-compact text-text-muted">
+              Shock absorbers, coilovers, tie rods, control arms, steering racks.
+            </p>
+</div>
+<div class="pt-space-md flex items-center text-secondary-container font-label-btn text-[13px] group-hover:translate-x-1 transition-transform">
+<span>Explore Category</span>
+<span class="material-symbols-outlined text-[16px] ml-1">arrow_forward</span>
+</div>
+</a>
+<!-- 4. Electrical Parts -->
+<a class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm hover:shadow-md transition-all group flex flex-col justify-between" data-path="shop" href="#">
+<div class="flex flex-col gap-space-xs">
+<div class="w-12 h-12 rounded-lg bg-surface-container-low text-primary-container flex items-center justify-center group-hover:bg-secondary-container group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-[26px]">bolt</span>
+</div>
+<h3 class="font-product-title text-product-title text-primary-container group-hover:text-secondary-container transition-colors">
+              Electrical Parts
+            </h3>
+<p class="font-body-compact text-body-compact text-text-muted">
+              Alternators, starters, heavy-duty batteries, fuses, relays.
+            </p>
+</div>
+<div class="pt-space-md flex items-center text-secondary-container font-label-btn text-[13px] group-hover:translate-x-1 transition-transform">
+<span>Explore Category</span>
+<span class="material-symbols-outlined text-[16px] ml-1">arrow_forward</span>
+</div>
+</a>
+<!-- 5. Filters & Lubricants -->
+<a class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm hover:shadow-md transition-all group flex flex-col justify-between" data-path="shop" href="#">
+<div class="flex flex-col gap-space-xs">
+<div class="w-12 h-12 rounded-lg bg-surface-container-low text-primary-container flex items-center justify-center group-hover:bg-secondary-container group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-[26px]">water_drop</span>
+</div>
+<h3 class="font-product-title text-product-title text-primary-container group-hover:text-secondary-container transition-colors">
+              Filters &amp; Lubricants
+            </h3>
+<p class="font-body-compact text-body-compact text-text-muted">
+              Oil filters, air cleaners, cabin filters, synthetic engine oils.
+            </p>
+</div>
+<div class="pt-space-md flex items-center text-secondary-container font-label-btn text-[13px] group-hover:translate-x-1 transition-transform">
+<span>Explore Category</span>
+<span class="material-symbols-outlined text-[16px] ml-1">arrow_forward</span>
+</div>
+</a>
+<!-- 6. Transmission & Clutch -->
+<a class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm hover:shadow-md transition-all group flex flex-col justify-between" data-path="shop" href="#">
+<div class="flex flex-col gap-space-xs">
+<div class="w-12 h-12 rounded-lg bg-surface-container-low text-primary-container flex items-center justify-center group-hover:bg-secondary-container group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-[26px]">settings</span>
+</div>
+<h3 class="font-product-title text-product-title text-primary-container group-hover:text-secondary-container transition-colors">
+              Transmission &amp; Clutch
+            </h3>
+<p class="font-body-compact text-body-compact text-text-muted">
+              Clutch kits, flywheels, transmission mounts, fluid kits.
+            </p>
+</div>
+<div class="pt-space-md flex items-center text-secondary-container font-label-btn text-[13px] group-hover:translate-x-1 transition-transform">
+<span>Explore Category</span>
+<span class="material-symbols-outlined text-[16px] ml-1">arrow_forward</span>
+</div>
+</a>
+<!-- 7. Body Parts -->
+<a class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm hover:shadow-md transition-all group flex flex-col justify-between" data-path="shop" href="#">
+<div class="flex flex-col gap-space-xs">
+<div class="w-12 h-12 rounded-lg bg-surface-container-low text-primary-container flex items-center justify-center group-hover:bg-secondary-container group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-[26px]">unfold_more_double</span>
+</div>
+<h3 class="font-product-title text-product-title text-primary-container group-hover:text-secondary-container transition-colors">
+              Body Parts &amp; Lights
+            </h3>
+<p class="font-body-compact text-body-compact text-text-muted">
+              Side mirrors, bumpers, OEM headlights, tail lamps, grills.
+            </p>
+</div>
+<div class="pt-space-md flex items-center text-secondary-container font-label-btn text-[13px] group-hover:translate-x-1 transition-transform">
+<span>Explore Category</span>
+<span class="material-symbols-outlined text-[16px] ml-1">arrow_forward</span>
+</div>
+</a>
+<!-- 8. Car Accessories -->
+<a class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm hover:shadow-md transition-all group flex flex-col justify-between" data-path="shop" href="#">
+<div class="flex flex-col gap-space-xs">
+<div class="w-12 h-12 rounded-lg bg-surface-container-low text-primary-container flex items-center justify-center group-hover:bg-secondary-container group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-[26px]">handyman</span>
+</div>
+<h3 class="font-product-title text-product-title text-primary-container group-hover:text-secondary-container transition-colors">
+              Car Accessories
+            </h3>
+<p class="font-body-compact text-body-compact text-text-muted">
+              Wiper blades, car care items, breakdown kits, rubber floor mats.
+            </p>
+</div>
+<div class="pt-space-md flex items-center text-secondary-container font-label-btn text-[13px] group-hover:translate-x-1 transition-transform">
+<span>Explore Category</span>
+<span class="material-symbols-outlined text-[16px] ml-1">arrow_forward</span>
+</div>
+</a>
+</div>
+</div>
+</section>
+<!-- 6. 'CAN'T FIND YOUR VEHICLE?' SUPPORT SECTION -->
+<section class="w-full py-space-3xl bg-surface">
+<div class="max-w-[1240px] mx-auto px-gutter lg:px-margin-desktop">
+<div class="bg-background-subtle rounded-3xl p-space-xl lg:p-space-2xl shadow-sm grid grid-cols-1 lg:grid-cols-12 gap-space-2xl items-center">
+<!-- Left Column: Guidance & Direct Action -->
+<div class="lg:col-span-7 flex flex-col gap-space-md">
+<div class="inline-flex items-center gap-space-xs px-space-sm py-1 rounded-full bg-surface-container-high text-primary-container font-label-badge text-label-badge w-fit">
+<span class="material-symbols-outlined text-[16px] text-secondary-container">search_check</span>
+<span>Accra &amp; Kumasi Technical Desk</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-primary-container">
+            Can’t Find Your Vehicle?
+          </h2>
+<p class="font-body-regular text-body-regular text-text-muted">
+            Don’t worry. If your vehicle model, year, or engine type is not listed, contact us with your vehicle details and the spare part you are looking for. Our team sources directly from certified importers and specialized Ghanaian automotive hubs.
+          </p>
+<div class="flex flex-col gap-space-xs pt-space-xs">
+<div class="flex items-center gap-space-xs text-body-compact font-body-compact text-primary">
+<span class="material-symbols-outlined text-whatsapp-green text-[20px]">check_circle</span>
+<span>Send chassis / VIN number or photo of your old part</span>
+</div>
+<div class="flex items-center gap-space-xs text-body-compact font-body-compact text-primary">
+<span class="material-symbols-outlined text-whatsapp-green text-[20px]">check_circle</span>
+<span>Direct technical advice from experienced Ghanaian parts specialists</span>
+</div>
+<div class="flex items-center gap-space-xs text-body-compact font-body-compact text-primary">
+<span class="material-symbols-outlined text-whatsapp-green text-[20px]">check_circle</span>
+<span>Rapid availability and Ghana Cedi (GH₵) pricing confirmed on WhatsApp</span>
+</div>
+</div>
+<div class="pt-space-md">
+<a class="inline-flex items-center justify-center gap-space-xs bg-whatsapp-green hover:bg-on-tertiary-container text-on-primary h-12 px-space-xl rounded-lg font-label-btn text-label-btn shadow-md transition-all active:scale-[0.98]" href="https://wa.me/233554592486?text=Hello%20AutoVault,%20I%20could%20not%20find%20my%20exact%20car%20model%20on%20your%20finder.%20Please%20help." rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+<span>Find Help on WhatsApp</span>
+</a>
+</div>
+</div>
+<!-- Right Column: Visual Component Card -->
+<div class="lg:col-span-5 relative">
+<div class="relative rounded-2xl overflow-hidden shadow-lg bg-surface-container-lowest">
+<img alt="Heavy duty automotive 12V car battery in studio environment" class="w-full aspect-square object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrCZSGt6LlgAVnHd1_-1tfLL4GR9yNYorzMVDYnxWGDyGIixU94qIUHM9xjAo4_xxVTB6mlFT9sek7WuvNTDpUBJgwlzG_wBnqi6tfpSYPitMPuJyYU-zpU4J-87r2ycamUZUSnXsDQFlEtqPFxDdz7eJY0h7y5YfiUX6BKHcYZQhBtIs4TbjvBBcfL5mVR1zchXfshuiy-mOer7HluthelaBypq8v3s7uH2mbvHI7N-WA"/>
+<div class="absolute bottom-4 left-4 right-4 bg-primary-container/90 backdrop-blur-md p-space-sm rounded-xl text-on-primary flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-whatsapp-green text-[22px]">phone_in_talk</span>
+<div>
+<div class="text-[11px] font-label-badge uppercase tracking-wider text-surface-variant">Dedicated Fitment Desk</div>
+<div class="font-product-title text-[15px] font-bold">+233 55 459 2486</div>
+</div>
+</div>
+<span class="px-2 py-1 bg-whatsapp-green/20 text-whatsapp-green text-[11px] font-bold rounded">Mon-Sat</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. 'HOW IT WORKS' 3-STEP PROCESS -->
+<section class="w-full py-space-3xl bg-surface-container-low/20">
+<div class="max-w-[1240px] mx-auto px-gutter lg:px-margin-desktop flex flex-col gap-space-2xl">
+<div class="text-center flex flex-col items-center gap-space-2xs max-w-xl mx-auto">
+<span class="font-label-badge text-label-badge text-secondary font-semibold uppercase tracking-wider">Fast &amp; Accurate</span>
+<h2 class="font-headline-lg text-headline-lg text-primary-container">
+          Finding Your Parts Is Simple
+        </h2>
+<p class="font-body-regular text-body-regular text-text-muted">
+          Our streamlined verification guarantees that you receive parts that install properly the first time.
+        </p>
+</div>
+<!-- 3 Steps Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg relative">
+<!-- Step 1 -->
+<div class="bg-surface-container-lowest p-space-xl rounded-2xl shadow-sm flex flex-col gap-space-sm relative">
+<div class="w-12 h-12 rounded-xl bg-primary-container text-on-primary font-headline-sm text-headline-sm flex items-center justify-center font-bold">
+            01
+          </div>
+<h3 class="font-headline-sm text-headline-sm text-primary-container pt-space-xs">
+            Select Your Vehicle
+          </h3>
+<p class="font-body-compact text-body-compact text-text-muted leading-relaxed">
+            Choose your vehicle make, model, manufacturing year, and engine type where known from our smart dropdown database.
+          </p>
+<div class="mt-auto pt-space-sm flex items-center text-label-caption font-label-caption text-secondary-container font-semibold">
+<span class="material-symbols-outlined text-[16px] mr-1">directions_car</span>
+            Instant compatibility match
+          </div>
+</div>
+<!-- Step 2 -->
+<div class="bg-surface-container-lowest p-space-xl rounded-2xl shadow-sm flex flex-col gap-space-sm relative">
+<div class="w-12 h-12 rounded-xl bg-secondary-container text-on-primary font-headline-sm text-headline-sm flex items-center justify-center font-bold">
+            02
+          </div>
+<h3 class="font-headline-sm text-headline-sm text-primary-container pt-space-xs">
+            Explore Parts
+          </h3>
+<p class="font-body-compact text-body-compact text-text-muted leading-relaxed">
+            Browse available product information, specs, OEM codes, and relevant categories filtered specifically for your chassis.
+          </p>
+<div class="mt-auto pt-space-sm flex items-center text-label-caption font-label-caption text-secondary-container font-semibold">
+<span class="material-symbols-outlined text-[16px] mr-1">verified_user</span>
+            Guaranteed OEM references
+          </div>
+</div>
+<!-- Step 3 -->
+<div class="bg-surface-container-lowest p-space-xl rounded-2xl shadow-sm flex flex-col gap-space-sm relative">
+<div class="w-12 h-12 rounded-xl bg-whatsapp-green text-on-primary font-headline-sm text-headline-sm flex items-center justify-center font-bold">
+            03
+          </div>
+<h3 class="font-headline-sm text-headline-sm text-primary-container pt-space-xs">
+            Confirm and Order
+          </h3>
+<p class="font-body-compact text-body-compact text-text-muted leading-relaxed">
+            Contact AutoVault through WhatsApp to confirm compatibility, stock availability, pricing, and swift nationwide delivery before payment.
+          </p>
+<div class="mt-auto pt-space-sm flex items-center text-label-caption font-label-caption text-whatsapp-green font-semibold">
+<span class="material-symbols-outlined text-[16px] mr-1">local_shipping</span>
+            Fast dispatch across Ghana
+          </div>
+</div>
+</div>
+</div>
+</section>
+<!-- 8. FINAL WHATSAPP CALL-TO-ACTION BANNER -->
+<section class="w-full bg-deep-navy text-on-primary py-space-3xl relative overflow-hidden">
+<div class="absolute -right-20 -bottom-20 w-80 h-80 rounded-full bg-secondary-container/10 blur-3xl pointer-events-none"></div>
+<div class="max-w-[1240px] mx-auto px-gutter lg:px-margin-desktop relative z-10 flex flex-col lg:flex-row items-center justify-between gap-space-xl">
+<div class="flex flex-col gap-space-xs text-center lg:text-left max-w-2xl">
+<span class="text-secondary-fixed text-label-badge font-label-badge uppercase tracking-wider font-semibold">Live Fitment Desk</span>
+<h2 class="font-headline-lg text-headline-lg lg:text-[40px] text-on-primary">
+          Need Help Finding the Right Spare Part?
+        </h2>
+<p class="font-body-regular text-body-regular text-surface-variant">
+          Tell us about your vehicle and the part you need. Our team in Accra &amp; Kumasi is ready to assist with your enquiry right away.
+        </p>
+</div>
+<div class="flex flex-col sm:flex-row items-center gap-space-md shrink-0">
+<a class="inline-flex items-center gap-space-xs bg-secondary-container hover:bg-orange-hover text-on-primary px-space-xl h-14 rounded-xl font-label-btn text-label-btn shadow-lg transition-all active:scale-[0.98]" href="https://wa.me/233554592486?text=Hello%20AutoVault%20Ghana,%20I%20am%20looking%20for%20a%20spare%20part%20and%20need%20verification." rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[24px]">chat</span>
+<span>Chat With AutoVault</span>
+</a>
+<div class="flex items-center gap-space-xs text-surface-variant font-body-compact text-body-compact">
+<span class="material-symbols-outlined text-whatsapp-green text-[20px]">call</span>
+<span>Or call directly: <strong class="text-on-primary">+233 55 459 2486</strong></span>
+</div>
+</div>
+</div>
+</section>
+</div>
+<script>
+  // Dynamic cascading selection for vehicle finder mock interactions
+  document.addEventListener('DOMContentLoaded', () => {
+    const makeSelect = document.getElementById('finderMake');
+    const modelSelect = document.getElementById('finderModel');
+
+    const modelDatabase = {
+      toyota: ['Corolla', 'Camry', 'Yaris', 'RAV4', 'Hilux', 'Land Cruiser'],
+      honda: ['Civic', 'Accord', 'CR-V', 'Fit', 'HR-V', 'Pilot'],
+      nissan: ['Sentra', 'Altima', 'Qashqai', 'Rogue', 'Navara', 'Patrol'],
+      hyundai: ['Elantra', 'Sonata', 'Tucson', 'Santa Fe', 'Accent'],
+      kia: ['Forte / Cerato', 'Optima / K5', 'Sportage', 'Sorento', 'Rio'],
+      mercedes: ['C-Class', 'E-Class', 'GLC', 'GLE', 'S-Class', 'Sprinter'],
+      bmw: ['3 Series', '5 Series', 'X3', 'X5', '1 Series'],
+      volkswagen: ['Golf', 'Passat', 'Tiguan', 'Polo', 'Touareg'],
+      ford: ['Focus', 'Fusion', 'Escape', 'Explorer', 'Ranger', 'F-150'],
+      mitsubishi: ['Lancer', 'Outlander', 'Pajero', 'L200'],
+      mazda: ['Mazda 3', 'Mazda 6', 'CX-5', 'CX-9'],
+      lexus: ['IS Series', 'ES Series', 'RX Series', 'GX Series']
+    };
+
+    if (makeSelect && modelSelect) {
+      makeSelect.addEventListener('change', (e) => {
+        const selectedMake = e.target.value;
+        const availableModels = modelDatabase[selectedMake] || ['Standard Model'];
+        
+        modelSelect.innerHTML = '';
+        availableModels.forEach((modelName) => {
+          const option = document.createElement('option');
+          option.value = modelName.toLowerCase().replace(/[^a-z0-9]/g, '-');
+          option.textContent = modelName;
+          modelSelect.appendChild(option);
+        });
+      });
+    }
+  });
+</script></main><footer class="w-full bg-deep-navy text-on-primary py-space-3xl"><div class="max-w-[1240px] mx-auto px-gutter lg:px-margin-desktop grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-2xl"><div class="flex flex-col gap-space-md"><div class="flex items-center gap-space-xs"><img alt="AutoVault Automotive Parts Logo.png" class="h-8 w-auto object-contain brightness-0 invert" src="https://lh3.googleusercontent.com/aida/ALJJyrC6hHPol3muMPufgA6KJ1gBWeqcQ0Qbbki6yPT8veIY6oeC2L80nhg7OLzEYVGa-XPEYT7st0k-WfFXRSDy2CeqnwCQ-xrNVAfaBWEwZam0cBTcVeFD6iBdAPwWqy0mgjcp8TMmDufr2RfQ8eCwYdgv1vARz-jgPEII-u4l2v9pqBs7a_wc0YeD0DL9Z5aCtaDEc0H0F5TvVUIE_QfBfkQJXR2kNVky8ncuMgE0RprGogC1UEqbVw6_MGEy"/><span class="font-headline-sm text-headline-sm text-on-primary tracking-tight font-bold">AutoVault</span></div><p class="font-body-regular text-body-regular text-surface-variant font-medium">Your Parts, Our Priority.</p><div class="flex items-start gap-space-xs text-surface-variant pt-space-xs"><span class="material-symbols-outlined text-secondary-container text-[20px] shrink-0">local_shipping</span><p class="font-body-compact text-body-compact">Accra, Kumasi &amp; Nationwide Logistics across Ghana</p></div></div><div class="flex flex-col gap-space-sm"><h3 class="font-product-title text-product-title text-on-primary uppercase tracking-wider">Quick Links</h3><ul class="flex flex-col gap-space-xs"><li class="nav-item"><a class="font-body-compact text-body-compact text-surface-variant hover:text-secondary-fixed transition-colors" data-path="shop" href="#">All Spare Parts</a></li><li class="nav-item"><a class="font-body-compact text-body-compact text-surface-variant hover:text-secondary-fixed transition-colors" data-path="find-parts" href="#">Vehicle Fitment Finder</a></li><li class="nav-item"><a class="font-body-compact text-body-compact text-surface-variant hover:text-secondary-fixed transition-colors" data-path="categories" href="#">Categories Matrix</a></li><li class="nav-item"><a class="font-body-compact text-body-compact text-surface-variant hover:text-secondary-fixed transition-colors" data-path="about-us" href="#">About AutoVault Ghana</a></li></ul></div><div class="flex flex-col gap-space-sm"><h3 class="font-product-title text-product-title text-on-primary uppercase tracking-wider">Customer Support</h3><ul class="flex flex-col gap-space-xs"><li class="nav-item"><a class="font-body-compact text-body-compact text-surface-variant hover:text-secondary-fixed transition-colors" data-path="contact" href="#">Help Desk &amp; Inquiries</a></li><li class="nav-item"><a class="font-body-compact text-body-compact text-surface-variant hover:text-secondary-fixed transition-colors" href="https://wa.me/233554592486" rel="noopener noreferrer" target="_blank">Instant WhatsApp Assistance</a></li><li class="nav-item"><a class="font-body-compact text-body-compact text-surface-variant hover:text-secondary-fixed transition-colors" data-path="cart" href="#">Review Cart (2 Parts)</a></li><li class="nav-item"><a class="font-body-compact text-body-compact text-surface-variant hover:text-secondary-fixed transition-colors" data-path="order-status" href="#">Track Ghana Delivery</a></li></ul></div><div class="flex flex-col gap-space-sm"><h3 class="font-product-title text-product-title text-on-primary uppercase tracking-wider">Contact Details</h3><div class="flex flex-col gap-space-xs font-body-compact text-body-compact text-surface-variant"><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-whatsapp-green text-[18px]">call</span><span>+233 55 459 2486</span></div><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-whatsapp-green text-[18px]">chat</span><span>WhatsApp: +233 55 459 2486</span></div><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-secondary-container text-[18px]">mail</span><span class="break-all">nanakwame4160@gmail.com</span></div><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-secondary-container text-[18px]">location_on</span><span>Accra &amp; Kumasi, Ghana</span></div></div></div></div><div class="max-w-[1240px] mx-auto px-gutter lg:px-margin-desktop mt-space-2xl pt-space-lg text-center text-surface-variant font-label-caption text-label-caption">© 2026 AutoVault. All rights reserved. Precision Ghanaian Automobile Parts.</div></footer></body></html>

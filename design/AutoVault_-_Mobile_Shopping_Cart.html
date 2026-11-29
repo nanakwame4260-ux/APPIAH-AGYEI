@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-primary-container": "#7985a2", "background-subtle": "#F7F8FA", "on-tertiary-container": "#32975b", "surface-container-low": "#f0f3ff", "surface-container-highest": "#dae3f7", "secondary-container": "#fe6b00", "deep-navy": "#0A1426", "inverse-surface": "#283140", "on-surface": "#131c2a", "surface-container": "#e7eeff", "surface-tint": "#525e7a", "surface": "#f9f9ff", "secondary-fixed-dim": "#ffb693", "tertiary": "#000401", "text-muted": "#667085", "status-error": "#C93636", "on-error": "#ffffff", "primary-container": "#101d35", "tertiary-fixed-dim": "#78db98", "on-primary": "#ffffff", "orange-hover": "#E85F00", "on-primary-fixed-variant": "#3a4761", "on-secondary-fixed": "#351000", "whatsapp-green": "#25D366", "status-warning": "#B76E00", "on-secondary": "#ffffff", "on-secondary-fixed-variant": "#7a3000", "surface-container-lowest": "#ffffff", "secondary-fixed": "#ffdbcc", "on-background": "#131c2a", "on-tertiary": "#ffffff", "error-container": "#ffdad6", "error": "#ba1a1a", "inverse-on-surface": "#ecf1ff", "on-secondary-container": "#572000", "surface-container-high": "#dfe8fd", "background": "#f9f9ff", "on-tertiary-fixed-variant": "#00522b", "primary": "#00030f", "border-divider": "#E8ECF1", "on-tertiary-fixed": "#00210e", "on-surface-variant": "#45474d", "primary-fixed-dim": "#bac6e6", "tertiary-container": "#00230f", "surface-variant": "#dae3f7", "on-primary-fixed": "#0e1b33", "outline": "#75777e", "outline-variant": "#c5c6ce", "surface-dim": "#d1daee", "primary-fixed": "#d8e2ff", "on-error-container": "#93000a", "surface-bright": "#f9f9ff", "inverse-primary": "#bac6e6", "secondary": "#a04100", "tertiary-fixed": "#94f7b2" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-xl": "2rem", "margin": "1rem", "space-md": "1rem", "space-2xs": "0.25rem", "gutter-desktop": "1.5rem", "gutter": "1rem", "space-xs": "0.5rem", "space-3xl": "4rem", "space-2xl": "3rem", "margin-desktop": "2rem", "space-lg": "1.5rem", "space-sm": "0.75rem" }, fontFamily: { "spec-code": ["Inter"], "price-lg": ["Inter"], "headline-md": ["Inter"], "label-caption": ["Inter"], "body-regular": ["Inter"], "price-md": ["Inter"], "label-badge": ["Inter"], "label-btn": ["Inter"], "headline-lg-mobile": ["Inter"], "body-compact": ["Inter"], "display-hero-mobile": ["Inter"], "headline-sm": ["Inter"], "headline-lg": ["Inter"], "product-title": ["Inter"], "display-hero": ["Inter"] }, fontSize: { "spec-code": ["13px", { "lineHeight": "18px", "letterSpacing": "0.03em", "fontWeight": "500" }], "price-lg": ["24px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }], "label-caption": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "body-regular": ["15px", { "lineHeight": "24px", "fontWeight": "400" }], "price-md": ["18px", { "lineHeight": "24px", "fontWeight": "700" }], "label-badge": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }], "label-btn": ["15px", { "lineHeight": "20px", "fontWeight": "600" }], "headline-lg-mobile": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "body-compact": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "display-hero-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "800" }], "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }], "headline-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "product-title": ["16px", { "lineHeight": "22px", "fontWeight": "600" }], "display-hero": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-regular text-body-regular text-on-surface antialiased flex flex-col min-h-screen"><header class="fixed top-0 inset-x-0 z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pt-safe"><div class="h-16 px-margin flex items-center justify-between gap-space-xs"><div class="flex items-center gap-space-2xs"><button aria-label="Go back" class="min-w-[44px] min-h-[44px] flex items-center justify-center text-on-surface hover:bg-surface-container rounded-full transition-colors" onclick="history.back()"><span class="material-symbols-outlined text-[24px]">arrow_back</span></button><img alt="AutoVault Automotive Parts Logo.png" class="h-7 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrC6hHPol3muMPufgA6KJ1gBWeqcQ0Qbbki6yPT8veIY6oeC2L80nhg7OLzEYVGa-XPEYT7st0k-WfFXRSDy2CeqnwCQ-xrNVAfaBWEwZam0cBTcVeFD6iBdAPwWqy0mgjcp8TMmDufr2RfQ8eCwYdgv1vARz-jgPEII-u4l2v9pqBs7a_wc0YeD0DL9Z5aCtaDEc0H0F5TvVUIE_QfBfkQJXR2kNVky8ncuMgE0RprGogC1UEqbVw6_MGEy"/><h1 class="font-product-title text-product-title font-semibold text-primary-container leading-none truncate max-w-[130px]">Shopping Cart</h1></div><div class="flex items-center gap-space-2xs"><a class="min-w-[44px] min-h-[44px] flex items-center justify-center rounded-full text-whatsapp-green hover:bg-whatsapp-green/10 transition-colors" href="https://wa.me/233554592486" target="_blank"><span class="material-symbols-outlined text-[24px]">chat</span></a><a class="relative min-w-[44px] min-h-[44px] flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container transition-colors" data-path="shopping-cart" href="#"><span class="material-symbols-outlined text-[24px]">shopping_bag</span><span class="absolute top-1.5 right-1.5 min-w-[18px] h-[18px] px-1 bg-secondary-container text-on-secondary rounded-full font-label-badge text-[10px] leading-tight flex items-center justify-center font-bold">3</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center ml-space-2xs"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col flex-1 relative w-full pt-16 bg-surface"><div class="flex flex-col w-full pb-28">
+<!-- Top Navigation & Demo State Switcher -->
+<section class="px-margin pt-space-sm pb-space-xs flex items-center justify-between gap-space-xs">
+<div class="flex items-center gap-space-2xs min-w-0">
+<a class="flex items-center gap-1 font-body-compact text-body-compact text-text-muted hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-[16px]">arrow_back_ios</span>
+<span>Continue Shopping</span>
+</a>
+</div>
+<!-- Interactive UX State Pill -->
+<div class="inline-flex items-center p-0.5 bg-surface-container rounded-full shadow-inner">
+<button class="px-2.5 py-1 rounded-full font-label-badge text-label-badge text-on-primary bg-primary-container shadow-sm transition-all duration-200" id="toggle-active-btn" onclick="toggleCartState('active')">
+        Active (<span id="cart-pill-count">3</span>)
+      </button>
+<button class="px-2.5 py-1 rounded-full font-label-badge text-label-badge text-text-muted hover:text-on-surface transition-all duration-200" id="toggle-empty-btn" onclick="toggleCartState('empty')">
+        Empty
+      </button>
+</div>
+</section>
+<!-- Active Cart Container -->
+<div class="flex flex-col w-full" id="cart-active-state">
+<!-- Header Summary Block -->
+<section class="px-margin pt-space-xs pb-space-sm flex flex-col gap-1.5">
+<div class="flex items-center gap-space-xs">
+<span class="px-2 py-0.5 bg-secondary-fixed text-on-secondary-fixed rounded font-label-badge text-label-badge tracking-wider uppercase">
+          Ghana Direct Auto Checkout
+        </span>
+</div>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-primary-container font-extrabold tracking-tight">
+        My Shopping Cart
+      </h2>
+<p class="font-body-compact text-body-compact text-text-muted">
+        Review your selected genuine parts before WhatsApp dispatch confirmation. Every order is reviewed by an AutoVault mechanic specialist.
+      </p>
+<!-- Cart Batch Pill Indicator -->
+<div class="mt-space-2xs inline-flex items-center gap-2 self-start px-3 py-1.5 bg-surface-container-low rounded-full">
+<span class="material-symbols-outlined text-[16px] text-on-tertiary-container" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-spec-code text-spec-code text-primary-container font-semibold">
+<span id="unique-count-label">3 Unique Items</span> (<span id="total-parts-count-label">4 Total Parts</span>)
+        </span>
+</div>
+</section>
+<!-- Cart Items Stack -->
+<section class="px-margin py-space-xs flex flex-col gap-space-sm" id="cart-items-container">
+<!-- Item 1: Brake Pads -->
+<article class="cart-card relative p-space-sm bg-surface-container-lowest rounded-xl shadow-sm flex flex-col gap-space-xs" data-item-id="item-1" data-unit-price="350">
+<div class="flex gap-space-sm">
+<div class="relative w-20 h-20 bg-background-subtle rounded-lg flex-shrink-0 flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-contain p-1" data-alt="High quality studio shot of a front vented slotted disc brake rotor with heavy-duty ceramic brake pads kit for Toyota Corolla, clean industrial neutral lighting, OEM automotive replacement spare part display." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmdy0eFDe5IVKVLspju5rjr6CwGdMVZEM9w0NN6u7RnKLm8Ir6O3xLru5aWAy92MEiYH9_b0SlWKjZdphddQn9TPCtuzdK-H0LL1_1K0dUqGFZtb5KClxIZu0hPgdYR9jaJNmRtCuBqrkO5fbmcR-bsc_tuMRHPk6PJXJM49mVJtKwz_y1tvZHX_SmRmkGd_GwtrxHdjlULjFNTA2qNkAye_Bqw82RsVdoBjGYpfpI"/>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-start justify-between gap-1">
+<span class="font-spec-code text-spec-code text-text-muted uppercase tracking-wider">Bosch • AV-BRK-001</span>
+<button aria-label="Remove item" class="text-text-muted hover:text-error transition-colors p-1 -mr-1" onclick="removeItem('item-1')">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+<h3 class="font-product-title text-product-title text-on-surface font-semibold truncate">Toyota Corolla Brake Pads</h3>
+<div class="mt-0.5 inline-flex items-center gap-1 self-start px-1.5 py-0.5 bg-surface-container rounded text-on-surface-variant font-label-caption text-label-caption">
+<span class="material-symbols-outlined text-[13px]">directions_car</span>
+<span class="truncate max-w-[190px]">Fits Toyota Corolla 2010–2018 (Front)</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-1.5 pt-0.5">
+<span class="w-2 h-2 rounded-full bg-whatsapp-green inline-block"></span>
+<span class="font-label-caption text-label-caption text-on-tertiary-container font-medium">Genuine In Stock (Accra Warehouse)</span>
+</div>
+<div class="flex items-center justify-between pt-space-2xs bg-surface-container-low/40 rounded-lg p-2">
+<div>
+<span class="font-label-caption text-label-caption text-text-muted block">Unit Price: GH₵ 350.00</span>
+<span class="font-price-md text-price-md text-primary-container font-bold item-line-subtotal">GH₵ 700.00</span>
+</div>
+<!-- Stepper -->
+<div class="flex items-center bg-surface-container-lowest rounded-lg p-0.5 shadow-sm">
+<button aria-label="Decrease quantity" class="w-8 h-8 flex items-center justify-center rounded-md bg-surface-container-low text-primary-container font-bold text-lg active:scale-95 transition-transform" onclick="updateQty('item-1', -1)">
+<span class="material-symbols-outlined text-[16px]">remove</span>
+</button>
+<span class="item-qty w-8 text-center font-spec-code text-spec-code font-bold text-primary-container">2</span>
+<button aria-label="Increase quantity" class="w-8 h-8 flex items-center justify-center rounded-md bg-surface-container-low text-primary-container font-bold text-lg active:scale-95 transition-transform" onclick="updateQty('item-1', 1)">
+<span class="material-symbols-outlined text-[16px]">add</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Item 2: Oil Filter -->
+<article class="cart-card relative p-space-sm bg-surface-container-lowest rounded-xl shadow-sm flex flex-col gap-space-xs" data-item-id="item-2" data-unit-price="80">
+<div class="flex gap-space-sm">
+<div class="relative w-20 h-20 bg-background-subtle rounded-lg flex-shrink-0 flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-contain p-1" data-alt="Automotive spin-on cylindrical engine oil filter alongside an air induction filter with rubber casing and mesh pleats, isolated studio product shot, professional auto parts packaging on clean reflective surface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC98ilm0Zd67IHfTEyMlbPNmqLXnKeVEtDeM-2gqtPaqFUSyIzkCVTyWB2SAPD-2MVziLFTnHP5KKX9WiYYn_oHZg1QrFRYPKMfjepWCgtZm23PGRaTP8Cdi-yBAPtdqCfe-QGMQr4XgVP_T57bt8yyycWVVWHIPP8NnnGSYqEBA7oSuYbE39amQVnI1b-tyAXTRqGTeNKSCzgnZHsVtW_fI2zv5RK3q3OHmgVlyXnf"/>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-start justify-between gap-1">
+<span class="font-spec-code text-spec-code text-text-muted uppercase tracking-wider">Denso • AV-FLT-002</span>
+<button aria-label="Remove item" class="text-text-muted hover:text-error transition-colors p-1 -mr-1" onclick="removeItem('item-2')">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+<h3 class="font-product-title text-product-title text-on-surface font-semibold truncate">Toyota Spin-on Engine Oil Filter</h3>
+<div class="mt-0.5 inline-flex items-center gap-1 self-start px-1.5 py-0.5 bg-surface-container rounded text-on-surface-variant font-label-caption text-label-caption">
+<span class="material-symbols-outlined text-[13px]">directions_car</span>
+<span class="truncate max-w-[190px]">Universal Toyota Dual VVT-i</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-1.5 pt-0.5">
+<span class="w-2 h-2 rounded-full bg-whatsapp-green inline-block"></span>
+<span class="font-label-caption text-label-caption text-on-tertiary-container font-medium">OEM Sealed Fresh Spec</span>
+</div>
+<div class="flex items-center justify-between pt-space-2xs bg-surface-container-low/40 rounded-lg p-2">
+<div>
+<span class="font-label-caption text-label-caption text-text-muted block">Unit Price: GH₵ 80.00</span>
+<span class="font-price-md text-price-md text-primary-container font-bold item-line-subtotal">GH₵ 80.00</span>
+</div>
+<!-- Stepper -->
+<div class="flex items-center bg-surface-container-lowest rounded-lg p-0.5 shadow-sm">
+<button aria-label="Decrease quantity" class="w-8 h-8 flex items-center justify-center rounded-md bg-surface-container-low text-primary-container font-bold text-lg active:scale-95 transition-transform" onclick="updateQty('item-2', -1)">
+<span class="material-symbols-outlined text-[16px]">remove</span>
+</button>
+<span class="item-qty w-8 text-center font-spec-code text-spec-code font-bold text-primary-container">1</span>
+<button aria-label="Increase quantity" class="w-8 h-8 flex items-center justify-center rounded-md bg-surface-container-low text-primary-container font-bold text-lg active:scale-95 transition-transform" onclick="updateQty('item-2', 1)">
+<span class="material-symbols-outlined text-[16px]">add</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Item 3: KYB Shock Absorber -->
+<article class="cart-card relative p-space-sm bg-surface-container-lowest rounded-xl shadow-sm flex flex-col gap-space-xs" data-item-id="item-3" data-unit-price="620">
+<div class="flex gap-space-sm">
+<div class="relative w-20 h-20 bg-background-subtle rounded-lg flex-shrink-0 flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-contain p-1" data-alt="Performance automotive gas coilover front shock absorber strut assembly with bright yellow steel spring, black anodized hydraulic body, studio catalog photography for Japanese SUV replacement suspension." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7MQJ3U1wMSGf-er5yEZ2cEl0De1jNPMGTl8dnUbsPXvaQBkrXntELLcgR-z7ZfwSJ-mWorkFKXXjRA1zOj_jL0qacqKIgI674siRtYII9IqV-7RV1ecRpzCHXjeZ9_I4TYkOO1D5Toaf_rA4vhTlGmg6DxVYpQGp0ZqdLJ435nOolqLG7ARcOWgqwPlkZrgQXrAj8qm7zFJWE9lwz7vW4TU6o0j5qTMPMs8dNw5HK"/>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-start justify-between gap-1">
+<span class="font-spec-code text-spec-code text-text-muted uppercase tracking-wider">KYB • AV-SUS-003</span>
+<button aria-label="Remove item" class="text-text-muted hover:text-error transition-colors p-1 -mr-1" onclick="removeItem('item-3')">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+<h3 class="font-product-title text-product-title text-on-surface font-semibold truncate">Heavy Duty Front Shock Absorber</h3>
+<div class="mt-0.5 inline-flex items-center gap-1 self-start px-1.5 py-0.5 bg-surface-container rounded text-on-surface-variant font-label-caption text-label-caption">
+<span class="material-symbols-outlined text-[13px]">directions_car</span>
+<span class="truncate max-w-[190px]">Fits Toyota RAV4 &amp; Corolla Cross</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-1.5 pt-0.5">
+<span class="w-2 h-2 rounded-full bg-whatsapp-green inline-block"></span>
+<span class="font-label-caption text-label-caption text-on-tertiary-container font-medium">24-Month Manufacturer Warranty</span>
+</div>
+<div class="flex items-center justify-between pt-space-2xs bg-surface-container-low/40 rounded-lg p-2">
+<div>
+<span class="font-label-caption text-label-caption text-text-muted block">Unit Price: GH₵ 620.00</span>
+<span class="font-price-md text-price-md text-primary-container font-bold item-line-subtotal">GH₵ 620.00</span>
+</div>
+<!-- Stepper -->
+<div class="flex items-center bg-surface-container-lowest rounded-lg p-0.5 shadow-sm">
+<button aria-label="Decrease quantity" class="w-8 h-8 flex items-center justify-center rounded-md bg-surface-container-low text-primary-container font-bold text-lg active:scale-95 transition-transform" onclick="updateQty('item-3', -1)">
+<span class="material-symbols-outlined text-[16px]">remove</span>
+</button>
+<span class="item-qty w-8 text-center font-spec-code text-spec-code font-bold text-primary-container">1</span>
+<button aria-label="Increase quantity" class="w-8 h-8 flex items-center justify-center rounded-md bg-surface-container-low text-primary-container font-bold text-lg active:scale-95 transition-transform" onclick="updateQty('item-3', 1)">
+<span class="material-symbols-outlined text-[16px]">add</span>
+</button>
+</div>
+</div>
+</article>
+</section>
+<!-- Cart Actions Controls -->
+<section class="px-margin py-space-xs flex items-center justify-between gap-space-xs">
+<button class="flex items-center gap-1.5 text-text-muted hover:text-error transition-colors py-1" onclick="clearCart()">
+<span class="material-symbols-outlined text-[18px]">delete_sweep</span>
+<span class="font-body-compact text-body-compact">Clear Entire Cart</span>
+</button>
+<a class="flex items-center gap-1 text-secondary-container font-label-btn text-label-btn hover:text-orange-hover transition-colors" href="#">
+<span class="material-symbols-outlined text-[18px]">add_circle</span>
+<span>+ Add More Spare Parts</span>
+</a>
+</section>
+<!-- Order Summary Card -->
+<section class="px-margin py-space-sm">
+<div class="p-space-md bg-surface-container-lowest rounded-xl shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container text-[20px]">receipt_long</span>
+<h3 class="font-headline-sm text-headline-sm font-bold text-primary-container">Order Summary</h3>
+</div>
+<span class="px-2 py-0.5 bg-surface-container text-on-surface-variant font-label-caption text-label-caption rounded-full">Accra Express</span>
+</div>
+<div class="flex flex-col gap-2 pt-1">
+<div class="flex items-center justify-between font-body-compact text-body-compact text-on-surface-variant">
+<span>Subtotal (<span id="summary-items-count">4</span> items)</span>
+<span class="font-semibold text-primary-container" id="summary-subtotal">GH₵ 1,400.00</span>
+</div>
+<div class="flex items-center justify-between font-body-compact text-body-compact text-on-surface-variant">
+<span class="flex items-center gap-1">
+              Estimated Delivery
+              <span class="material-symbols-outlined text-[15px] text-text-muted" title="Calculated based on rider/OA courier destination">help_outline</span>
+</span>
+<span class="px-2 py-0.5 bg-surface-container-high rounded text-primary-container font-spec-code text-spec-code">To Be Confirmed</span>
+</div>
+<div class="flex items-center justify-between font-body-compact text-body-compact text-on-surface-variant">
+<span class="flex items-center gap-1 text-on-tertiary-container font-medium">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+              Fitment Guarantee
+            </span>
+<span class="text-on-tertiary-container font-semibold">Included Free</span>
+</div>
+</div>
+<!-- Light structural separation -->
+<div class="h-0.5 bg-surface-container-low my-1"></div>
+<div class="flex items-baseline justify-between">
+<div>
+<span class="font-headline-sm text-headline-sm font-extrabold text-primary-container" id="summary-grand-total">GH₵ 1,400.00</span>
+<span class="block font-label-caption text-label-caption text-text-muted">Excludes local courier dispatch fee</span>
+</div>
+<div class="text-right">
+<span class="px-2 py-1 bg-surface-container text-secondary font-spec-code text-spec-code font-bold rounded">Cash/MoMo on Check</span>
+</div>
+</div>
+<!-- Ghana Dispatch Informational Notice -->
+<div class="p-space-sm bg-surface-container-low rounded-lg flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-secondary-container text-[20px] mt-0.5 flex-shrink-0">info</span>
+<p class="font-label-caption text-label-caption text-on-surface-variant leading-snug">
+            Delivery charges and real-time inventory will be confirmed by our technical dispatch team on WhatsApp before payment.
+          </p>
+</div>
+<!-- Primary WhatsApp Conversion Action -->
+<a class="w-full min-h-[52px] bg-secondary-container hover:bg-orange-hover text-on-secondary rounded-lg font-label-btn text-label-btn flex items-center justify-center gap-2 shadow-md transition-all active:scale-[0.98]" href="https://wa.me/233554592486?text=Hello%20AutoVault%20Ghana,%20I%20would%20like%20to%20order%20the%20following%20genuine%20parts:%203%20Items,%20Subtotal:%20GH₵1,400.00" id="whatsapp-order-btn" target="_blank">
+<span class="material-symbols-outlined text-[22px]">chat</span>
+<span>Proceed to WhatsApp Checkout</span>
+</a>
+<p class="text-center font-label-caption text-label-caption text-text-muted">
+          Your order summary (<span id="whatsapp-note-items">3 items</span>, <span id="whatsapp-note-total">GH₵ 1,400.00</span>) will be prepared automatically in WhatsApp.
+        </p>
+</div>
+</section>
+<!-- Ghana Context Trust & Payment Methods -->
+<section class="px-margin py-space-xs flex flex-col gap-space-sm">
+<div class="p-space-sm bg-surface-container-low rounded-xl flex flex-col gap-space-xs">
+<span class="font-label-badge text-label-badge text-text-muted uppercase tracking-wider">Accepted Direct Dispatch Payments</span>
+<div class="flex items-center gap-space-xs flex-wrap">
+<div class="px-2.5 py-1 bg-surface-container-lowest rounded-md shadow-sm flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-status-warning"></span>
+<span class="font-spec-code text-spec-code text-primary-container font-semibold">MTN MoMo</span>
+</div>
+<div class="px-2.5 py-1 bg-surface-container-lowest rounded-md shadow-sm flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-status-error"></span>
+<span class="font-spec-code text-spec-code text-primary-container font-semibold">Telecel Cash</span>
+</div>
+<div class="px-2.5 py-1 bg-surface-container-lowest rounded-md shadow-sm flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[15px] text-whatsapp-green">payments</span>
+<span class="font-spec-code text-spec-code text-primary-container font-semibold">Cash On Dispatch (Accra &amp; Kumasi)</span>
+</div>
+</div>
+</div>
+<!-- 100% Fitment Guarantee Banner -->
+<div class="p-space-sm bg-surface-container-lowest rounded-xl shadow-sm flex items-start gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-on-tertiary-container/10 flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-on-tertiary-container text-[22px]">verified_user</span>
+</div>
+<div class="flex flex-col">
+<h4 class="font-product-title text-product-title font-bold text-primary-container">100% Fitment Guarantee</h4>
+<p class="font-body-compact text-body-compact text-text-muted leading-tight mt-0.5">
+            If a part doesn't fit after verification with our technical desk, we exchange or refund immediately across our Accra &amp; Kumasi branches.
+          </p>
+</div>
+</div>
+</section>
+<!-- Mechanic Consultation Banner -->
+<section class="px-margin py-space-sm">
+<div class="p-space-md bg-primary-container rounded-xl text-on-primary flex flex-col gap-space-sm shadow-md">
+<div class="flex items-start gap-space-xs">
+<div class="w-9 h-9 rounded-lg bg-surface-container-low/10 flex items-center justify-center flex-shrink-0 text-whatsapp-green">
+<span class="material-symbols-outlined text-[22px]">build_circle</span>
+</div>
+<div class="flex flex-col">
+<h4 class="font-headline-sm text-headline-sm font-bold text-on-primary">Unsure about chassis or model fitment?</h4>
+<p class="font-body-compact text-body-compact text-primary-fixed-dim leading-snug mt-1">
+              Share your VIN or picture of your faulty part. Our Accra depot technicians will double-check your compatibility before dispatch.
+            </p>
+</div>
+</div>
+<a class="w-full min-h-[44px] bg-whatsapp-green hover:bg-whatsapp-green/90 text-on-primary rounded-lg font-label-btn text-label-btn flex items-center justify-center gap-2 transition-colors" href="https://wa.me/233554592486?text=Hello%20AutoVault%20Mechanic,%20I%20have%20a%20question%20about%20part%20fitment." target="_blank">
+<span class="material-symbols-outlined text-[20px]">support_agent</span>
+<span>Chat With Mechanic on WhatsApp</span>
+</a>
+</div>
+</section>
+<!-- How Ordering Works Step Indicator -->
+<section class="px-margin py-space-sm flex flex-col gap-space-xs">
+<h4 class="font-headline-sm text-headline-sm font-bold text-primary-container">How Ordering Works</h4>
+<div class="flex flex-col gap-2.5 pt-1">
+<div class="flex items-start gap-space-sm p-space-sm bg-surface-container-lowest rounded-lg">
+<div class="w-6 h-6 rounded-full bg-secondary-fixed text-on-secondary-fixed font-bold font-spec-code text-spec-code flex items-center justify-center flex-shrink-0">
+            1
+          </div>
+<div class="flex flex-col">
+<span class="font-product-title text-product-title font-semibold text-primary-container">Review Your Cart</span>
+<span class="font-body-compact text-body-compact text-text-muted">Check vehicle specs, OEM codes, and batch quantities.</span>
+</div>
+</div>
+<div class="flex items-start gap-space-sm p-space-sm bg-surface-container-lowest rounded-lg">
+<div class="w-6 h-6 rounded-full bg-secondary-fixed text-on-secondary-fixed font-bold font-spec-code text-spec-code flex items-center justify-center flex-shrink-0">
+            2
+          </div>
+<div class="flex flex-col">
+<span class="font-product-title text-product-title font-semibold text-primary-container">Send Your Order</span>
+<span class="font-body-compact text-body-compact text-text-muted">Tap Proceed to WhatsApp with your pre-formatted parts list.</span>
+</div>
+</div>
+<div class="flex items-start gap-space-sm p-space-sm bg-surface-container-lowest rounded-lg">
+<div class="w-6 h-6 rounded-full bg-secondary-fixed text-on-secondary-fixed font-bold font-spec-code text-spec-code flex items-center justify-center flex-shrink-0">
+            3
+          </div>
+<div class="flex flex-col">
+<span class="font-product-title text-product-title font-semibold text-primary-container">Confirm &amp; Receive</span>
+<span class="font-body-compact text-body-compact text-text-muted">Warehouse team confirms stock, rider/OA courier fee, and MoMo payment.</span>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Empty Cart State Screen (Hidden initially, toggled via prototype switch) -->
+<div class="hidden flex-col items-center justify-center text-center px-margin py-space-3xl w-full" id="cart-empty-state">
+<div class="relative w-28 h-28 rounded-full bg-surface-container flex items-center justify-center mb-space-md">
+<span class="material-symbols-outlined text-[60px] text-text-muted" style="font-variation-settings: 'FILL' 0;">production_quantity_limits</span>
+<div class="absolute bottom-1 right-1 w-9 h-9 rounded-full bg-secondary-container text-on-secondary flex items-center justify-center shadow-md">
+<span class="material-symbols-outlined text-[20px]">add</span>
+</div>
+</div>
+<span class="px-3 py-1 bg-surface-container text-text-muted rounded-full font-label-badge text-label-badge uppercase tracking-wider mb-2">
+      No Parts Queued
+    </span>
+<h3 class="font-headline-md text-headline-md font-bold text-primary-container mb-2">
+      Your Cart Is Empty
+    </h3>
+<p class="font-body-regular text-body-regular text-text-muted max-w-[280px] mb-space-lg">
+      Search by vehicle Make, Model, or OEM code to find guaranteed matching parts for your car.
+    </p>
+<div class="flex flex-col gap-space-sm w-full max-w-[320px]">
+<button class="w-full min-h-[48px] bg-secondary-container hover:bg-orange-hover text-on-secondary rounded-lg font-label-btn text-label-btn flex items-center justify-center gap-2 shadow-md transition-colors" onclick="toggleCartState('active')">
+<span class="material-symbols-outlined text-[20px]">search</span>
+<span>Explore Spare Parts Catalog</span>
+</button>
+<a class="w-full min-h-[44px] bg-surface-container hover:bg-surface-container-high text-primary-container rounded-lg font-label-btn text-label-btn flex items-center justify-center gap-2 transition-colors" href="https://wa.me/233554592486?text=Hello%20AutoVault,%20I%20am%20looking%20for%20a%20spare%20part." target="_blank">
+<span class="material-symbols-outlined text-whatsapp-green text-[20px]">chat</span>
+<span>Request Part via WhatsApp</span>
+</a>
+</div>
+</div>
+<!-- Fixed Sticky Bottom Bar for Mobile Viewport -->
+<aside class="fixed bottom-0 inset-x-0 z-40 bg-surface-container-lowest/95 backdrop-blur-md shadow-[0_-4px_16px_rgba(16,29,53,0.08)] px-margin py-2.5 pb-safe flex items-center justify-between gap-space-sm" id="sticky-bottom-cart-bar">
+<div class="flex flex-col min-w-0">
+<span class="font-label-caption text-label-caption text-text-muted">Total (<span id="sticky-count">3 items</span>)</span>
+<span class="font-price-md text-price-md font-extrabold text-primary-container truncate" id="sticky-subtotal">GH₵ 1,400.00</span>
+</div>
+<a class="flex-1 max-w-[210px] min-h-[46px] bg-whatsapp-green hover:bg-whatsapp-green/90 text-on-primary rounded-lg font-label-btn text-label-btn flex items-center justify-center gap-1.5 shadow-md active:scale-95 transition-all" href="https://wa.me/233554592486?text=Hello%20AutoVault%20Ghana,%20I%20would%20like%20to%20order%20the%20following%20genuine%20parts:%203%20Items,%20Subtotal:%20GH₵1,400.00" id="sticky-whatsapp-link" target="_blank">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+<span class="truncate">Order WhatsApp →</span>
+</a>
+</aside>
+</div>
+<script>
+  // Dynamic Mobile Cart Logic for AutoVault
+  const cartData = {
+    'item-1': { name: 'Toyota Corolla Brake Pads', price: 350, qty: 2 },
+    'item-2': { name: 'Toyota Engine Oil Filter', price: 80, qty: 1 },
+    'item-3': { name: 'KYB Front Shock Absorber', price: 620, qty: 1 }
+  };
+
+  function updateQty(itemId, delta) {
+    if (!cartData[itemId]) return;
+    const newQty = cartData[itemId].qty + delta;
+    if (newQty <= 0) {
+      removeItem(itemId);
+      return;
+    }
+    cartData[itemId].qty = newQty;
+    const card = document.querySelector(`[data-item-id="${itemId}"]`);
+    if (card) {
+      const qtyLabel = card.querySelector('.item-qty');
+      const subtotalLabel = card.querySelector('.item-line-subtotal');
+      if (qtyLabel) qtyLabel.textContent = newQty;
+      if (subtotalLabel) {
+        subtotalLabel.textContent = 'GH₵ ' + (cartData[itemId].price * newQty).toLocaleString('en-US', { minimumFractionDigits: 2 });
+      }
+    }
+    recalculateCart();
+  }
+
+  function removeItem(itemId) {
+    delete cartData[itemId];
+    const card = document.querySelector(`[data-item-id="${itemId}"]`);
+    if (card) {
+      card.remove();
+    }
+    recalculateCart();
+    if (Object.keys(cartData).length === 0) {
+      toggleCartState('empty');
+    }
+  }
+
+  function clearCart() {
+    for (const key in cartData) {
+      delete cartData[key];
+    }
+    const container = document.getElementById('cart-items-container');
+    if (container) container.innerHTML = '';
+    toggleCartState('empty');
+    recalculateCart();
+  }
+
+  function recalculateCart() {
+    let grandTotal = 0;
+    let totalItemsCount = 0;
+    const uniqueItemsCount = Object.keys(cartData).length;
+
+    for (const id in cartData) {
+      grandTotal += cartData[id].price * cartData[id].qty;
+      totalItemsCount += cartData[id].qty;
+    }
+
+    const formattedTotal = 'GH₵ ' + grandTotal.toLocaleString('en-US', { minimumFractionDigits: 2 });
+
+    // Update labels
+    const pillCount = document.getElementById('cart-pill-count');
+    if (pillCount) pillCount.textContent = uniqueItemsCount;
+
+    const uniqueLabel = document.getElementById('unique-count-label');
+    if (uniqueLabel) uniqueLabel.textContent = uniqueItemsCount + ' Unique Item' + (uniqueItemsCount === 1 ? '' : 's');
+
+    const totalPartsLabel = document.getElementById('total-parts-count-label');
+    if (totalPartsLabel) totalPartsLabel.textContent = totalItemsCount + ' Total Part' + (totalItemsCount === 1 ? '' : 's');
+
+    const summarySubtotal = document.getElementById('summary-subtotal');
+    if (summarySubtotal) summarySubtotal.textContent = formattedTotal;
+
+    const summaryGrandTotal = document.getElementById('summary-grand-total');
+    if (summaryGrandTotal) summaryGrandTotal.textContent = formattedTotal;
+
+    const summaryItemsCount = document.getElementById('summary-items-count');
+    if (summaryItemsCount) summaryItemsCount.textContent = totalItemsCount;
+
+    const stickySubtotal = document.getElementById('sticky-subtotal');
+    if (stickySubtotal) stickySubtotal.textContent = formattedTotal;
+
+    const stickyCount = document.getElementById('sticky-count');
+    if (stickyCount) stickyCount.textContent = uniqueItemsCount + ' item' + (uniqueItemsCount === 1 ? '' : 's');
+
+    const waNoteItems = document.getElementById('whatsapp-note-items');
+    if (waNoteItems) waNoteItems.textContent = uniqueItemsCount + ' items';
+
+    const waNoteTotal = document.getElementById('whatsapp-note-total');
+    if (waNoteTotal) waNoteTotal.textContent = formattedTotal;
+
+    // Update WhatsApp links
+    const waUrl = 'https://wa.me/233554592486?text=' + encodeURIComponent('Hello AutoVault Ghana, I would like to order: ' + uniqueItemsCount + ' Parts (' + totalItemsCount + ' total), Estimated Total: ' + formattedTotal);
+    const waMainBtn = document.getElementById('whatsapp-order-btn');
+    if (waMainBtn) waMainBtn.href = waUrl;
+    const waStickyLink = document.getElementById('sticky-whatsapp-link');
+    if (waStickyLink) waStickyLink.href = waUrl;
+  }
+
+  function toggleCartState(state) {
+    const activeSection = document.getElementById('cart-active-state');
+    const emptySection = document.getElementById('cart-empty-state');
+    const stickyBar = document.getElementById('sticky-bottom-cart-bar');
+    const activeBtn = document.getElementById('toggle-active-btn');
+    const emptyBtn = document.getElementById('toggle-empty-btn');
+
+    if (state === 'empty') {
+      activeSection.classList.add('hidden');
+      emptySection.classList.remove('hidden');
+      emptySection.classList.add('flex');
+      stickyBar.classList.add('hidden');
+
+      activeBtn.classList.remove('bg-primary-container', 'text-on-primary');
+      activeBtn.classList.add('text-text-muted');
+      emptyBtn.classList.remove('text-text-muted');
+      emptyBtn.classList.add('bg-primary-container', 'text-on-primary');
+    } else {
+      activeSection.classList.remove('hidden');
+      emptySection.classList.add('hidden');
+      emptySection.classList.remove('flex');
+      stickyBar.classList.remove('hidden');
+
+      emptyBtn.classList.remove('bg-primary-container', 'text-on-primary');
+      emptyBtn.classList.add('text-text-muted');
+      activeBtn.classList.remove('text-text-muted');
+      activeBtn.classList.add('bg-primary-container', 'text-on-primary');
+    }
+  }
+</script><footer class="w-full bg-surface-container-low px-margin py-space-xl mt-space-xl flex flex-col gap-space-md"><div class="flex flex-col gap-space-2xs"><div class="flex items-center gap-space-xs"><img alt="AutoVault Automotive Parts Logo.png" class="h-6 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrC6hHPol3muMPufgA6KJ1gBWeqcQ0Qbbki6yPT8veIY6oeC2L80nhg7OLzEYVGa-XPEYT7st0k-WfFXRSDy2CeqnwCQ-xrNVAfaBWEwZam0cBTcVeFD6iBdAPwWqy0mgjcp8TMmDufr2RfQ8eCwYdgv1vARz-jgPEII-u4l2v9pqBs7a_wc0YeD0DL9Z5aCtaDEc0H0F5TvVUIE_QfBfkQJXR2kNVky8ncuMgE0RprGogC1UEqbVw6_MGEy"/><span class="font-headline-sm text-headline-sm font-bold text-primary-container">AutoVault Ghana</span></div><p class="font-body-compact text-body-compact text-text-muted">Genuine OEM &amp; verified aftermarket replacement auto parts distribution across Ghana.</p></div><div class="flex flex-col gap-space-xs pt-space-xs"><div class="flex items-start gap-space-xs"><span class="material-symbols-outlined text-[18px] text-secondary mt-0.5">location_on</span><span class="font-body-compact text-body-compact text-on-surface"><strong class="font-semibold">Ghana Hubs:</strong> Accra &amp; Kumasi</span></div><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[18px] text-whatsapp-green">call</span><a class="font-body-compact text-body-compact text-on-surface hover:text-secondary transition-colors" href="tel:+233554592486">+233 55 459 2486</a></div><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[18px] text-text-muted">mail</span><a class="font-body-compact text-body-compact text-on-surface hover:text-secondary transition-colors" href="mailto:nanakwame4160@gmail.com">nanakwame4160@gmail.com</a></div></div><div class="pt-space-xs"><span class="font-label-caption text-label-caption text-text-muted">© 2025 AutoVault Ghana. Reliable Fleet &amp; Vehicle Parts.</span></div></footer></main></body></html>
